@@ -1,0 +1,13 @@
+{
+  "moveFileUp": "{{name}} को सूची में ऊपर, स्थिति {{position}} / {{total}}",
+  "moveFileDown": "{{name}} को सूची में नीचे, स्थिति {{position}} / {{total}}",
+  "removeFile": "{{name}} को सूची से हटाएँ",
+  "movePageUp": "पेज {{position}} ऊपर, स्थिति {{position}} / {{total}}",
+  "movePageDown": "पेज {{position}} नीचे, स्थिति {{position}} / {{total}}",
+  "qualityValue": "{{percent}} प्रतिशत",
+  "zoomValue": "ज़ूम {{value}}",
+  "dismissAlert": "सूचना बंद करें",
+  "closeDialog": "संवाद बंद करें",
+  "closeMenu": "मेनू बंद करें",
+  "mainContent": "मुख्य सामग्री"
+}

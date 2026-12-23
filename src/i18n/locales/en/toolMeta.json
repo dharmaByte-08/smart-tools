@@ -1,0 +1,403 @@
+{
+  "imageCompressor": {
+    "formats": [
+      "JPEG, JPG, PNG, WebP (up to 25 MB each)"
+    ],
+    "limitations": "Images up to 25 MB each. Processing runs in your browser.",
+    "tips": [
+      "Lower quality gives smaller files; compare sizes before downloading."
+    ],
+    "faq": [
+      {
+        "question": "Which formats can I compress?",
+        "answer": "JPEG, JPG, PNG, and WebP up to 25 MB each."
+      },
+      {
+        "question": "Will quality stay the same?",
+        "answer": "You choose the quality level. Higher quality means a larger file."
+      }
+    ]
+  },
+  "imageResizer": {
+    "formats": [
+      "JPEG, JPG, PNG, WebP (up to 25 MB each)"
+    ],
+    "limitations": "Images up to 25 MB each. Processing runs in your browser.",
+    "tips": [
+      "Lock aspect ratio to avoid stretched images."
+    ],
+    "faq": [
+      {
+        "question": "Can I resize by percentage?",
+        "answer": "Yes. Use pixel dimensions or a percentage of the original size."
+      }
+    ]
+  },
+  "jpgToPng": {
+    "formats": [
+      "JPEG or JPG (up to 25 MB)"
+    ],
+    "limitations": "Images up to 25 MB each. Processing runs in your browser.",
+    "tips": [
+      "PNG is larger than JPG but supports transparency after conversion from opaque JPG."
+    ],
+    "faq": [
+      {
+        "question": "Do I need PNG?",
+        "answer": "Use PNG when you need lossless storage or editing; JPG is smaller for photos."
+      }
+    ]
+  },
+  "pngToJpg": {
+    "formats": [
+      "PNG (up to 25 MB)"
+    ],
+    "limitations": "Images up to 25 MB each. Processing runs in your browser.",
+    "tips": [
+      "Pick a background color for transparent areas before converting to JPG."
+    ],
+    "faq": [
+      {
+        "question": "What happens to transparency?",
+        "answer": "JPG has no alpha channel; transparent pixels use the background color you choose."
+      }
+    ]
+  },
+  "imageCropper": {
+    "formats": [
+      "JPEG, JPG, PNG, WebP (up to 25 MB each)"
+    ],
+    "limitations": "Images up to 25 MB each. Processing runs in your browser.",
+    "tips": [
+      "Use aspect ratio presets for social or print sizes."
+    ],
+    "faq": [
+      {
+        "question": "Can I crop freely?",
+        "answer": "Yes. Free crop or fixed ratios such as 1:1 or 16:9 are available."
+      }
+    ]
+  },
+  "imageRotator": {
+    "formats": [
+      "JPEG, JPG, PNG, WebP (up to 25 MB each)"
+    ],
+    "limitations": "Images up to 25 MB each. Processing runs in your browser.",
+    "tips": [
+      "Combine rotate and flip before downloading once."
+    ],
+    "faq": [
+      {
+        "question": "Is metadata preserved?",
+        "answer": "The exported image is redrawn in the browser; EXIF orientation may not be kept in the file."
+      }
+    ]
+  },
+  "pdfMerge": {
+    "formats": [
+      "PDF (up to 50 MB)"
+    ],
+    "limitations": "PDFs up to 50 MB each. Password-protected PDFs must be unlocked first. Page thumbnails show at most 100 pages.",
+    "tips": [
+      "Reorder files before merging; order in the list is the page order in the output."
+    ],
+    "faq": [
+      {
+        "question": "Can I use password-protected PDFs?",
+        "answer": "No. This tool cannot remove or bypass PDF passwords. Unlock the file in another app, then upload it here."
+      },
+      {
+        "question": "How many PDFs can I merge?",
+        "answer": "Add multiple PDFs (each up to 50 MB). All are combined in the order shown."
+      }
+    ]
+  },
+  "pdfSplit": {
+    "formats": [
+      "PDF (up to 50 MB)"
+    ],
+    "limitations": "PDFs up to 50 MB each. Password-protected PDFs must be unlocked first. Page thumbnails show at most 100 pages.",
+    "tips": [
+      "Use page ranges like 1, 3-5 or split every page into a ZIP."
+    ],
+    "faq": [
+      {
+        "question": "Can I use password-protected PDFs?",
+        "answer": "No. This tool cannot remove or bypass PDF passwords. Unlock the file in another app, then upload it here."
+      },
+      {
+        "question": "Can I split one page only?",
+        "answer": "Yes. Enter a single page number or a range in the page range field."
+      }
+    ]
+  },
+  "pdfToJpg": {
+    "formats": [
+      "PDF (up to 50 MB)"
+    ],
+    "limitations": "PDFs up to 50 MB each. Password-protected PDFs must be unlocked first. Page thumbnails show at most 100 pages.",
+    "tips": [
+      "Adjust render scale for sharper or smaller JPG output."
+    ],
+    "faq": [
+      {
+        "question": "Can I use password-protected PDFs?",
+        "answer": "No. This tool cannot remove or bypass PDF passwords. Unlock the file in another app, then upload it here."
+      },
+      {
+        "question": "How many pages are rendered?",
+        "answer": "All pages in the PDF are exported as JPG images when you process the file."
+      }
+    ]
+  },
+  "jpgToPdf": {
+    "formats": [
+      "JPEG, JPG, PNG, WebP images (up to 25 MB each)"
+    ],
+    "limitations": "Add multiple images (25 MB each). Images are placed on PDF pages in list order.",
+    "tips": [
+      "Reorder images before building the PDF."
+    ],
+    "faq": [
+      {
+        "question": "How many images can I add?",
+        "answer": "Add as many images as you need; each must be 25 MB or less."
+      },
+      {
+        "question": "Can I use password-protected PDFs?",
+        "answer": "No. This tool cannot remove or bypass PDF passwords. Unlock the file in another app, then upload it here."
+      }
+    ]
+  },
+  "pdfCompressor": {
+    "formats": [
+      "PDF (up to 50 MB)"
+    ],
+    "limitations": "PDFs up to 50 MB each. Password-protected PDFs must be unlocked first. Page thumbnails show at most 100 pages.",
+    "tips": [
+      "Many PDFs are already optimized; little or no size reduction is normal."
+    ],
+    "faq": [
+      {
+        "question": "Can I use password-protected PDFs?",
+        "answer": "No. This tool cannot remove or bypass PDF passwords. Unlock the file in another app, then upload it here."
+      },
+      {
+        "question": "Why did file size not shrink?",
+        "answer": "PDFs that are already compressed or mostly vector graphics may not get smaller. We only show real before and after sizes."
+      },
+      {
+        "question": "Does this recompress images inside the PDF?",
+        "answer": "The optimizer rebuilds the PDF in the browser; results depend on how the original was made."
+      }
+    ]
+  },
+  "pdfRotate": {
+    "formats": [
+      "PDF (up to 50 MB)"
+    ],
+    "limitations": "PDFs up to 50 MB each. Password-protected PDFs must be unlocked first. Page thumbnails show at most 100 pages.",
+    "tips": [
+      "Rotate all pages or pick specific pages before export."
+    ],
+    "faq": [
+      {
+        "question": "Can I use password-protected PDFs?",
+        "answer": "No. This tool cannot remove or bypass PDF passwords. Unlock the file in another app, then upload it here."
+      }
+    ]
+  },
+  "pdfPageExtractor": {
+    "formats": [
+      "PDF (up to 50 MB)"
+    ],
+    "limitations": "PDFs up to 50 MB each. Password-protected PDFs must be unlocked first. Page thumbnails show at most 100 pages.",
+    "tips": [
+      "Click thumbnails to choose pages to extract."
+    ],
+    "faq": [
+      {
+        "question": "Can I use password-protected PDFs?",
+        "answer": "No. This tool cannot remove or bypass PDF passwords. Unlock the file in another app, then upload it here."
+      }
+    ]
+  },
+  "pdfPageOrganizer": {
+    "formats": [
+      "PDF (up to 50 MB)"
+    ],
+    "limitations": "PDFs up to 50 MB each. Password-protected PDFs must be unlocked first. Page thumbnails show at most 100 pages.",
+    "tips": [
+      "Drag thumbnails to reorder pages before downloading."
+    ],
+    "faq": [
+      {
+        "question": "Can I use password-protected PDFs?",
+        "answer": "No. This tool cannot remove or bypass PDF passwords. Unlock the file in another app, then upload it here."
+      }
+    ]
+  },
+  "pdfWatermark": {
+    "formats": [
+      "PDF (up to 50 MB)"
+    ],
+    "limitations": "PDFs up to 50 MB each. Password-protected PDFs must be unlocked first. Page thumbnails show at most 100 pages.",
+    "tips": [
+      "Lower opacity keeps text readable under the watermark."
+    ],
+    "faq": [
+      {
+        "question": "Can I use password-protected PDFs?",
+        "answer": "No. This tool cannot remove or bypass PDF passwords. Unlock the file in another app, then upload it here."
+      }
+    ]
+  },
+  "pdfPageRemover": {
+    "formats": [
+      "PDF (up to 50 MB)"
+    ],
+    "limitations": "PDFs up to 50 MB each. Password-protected PDFs must be unlocked first. Page thumbnails show at most 100 pages.",
+    "tips": [
+      "Select pages to remove, then confirm before export."
+    ],
+    "faq": [
+      {
+        "question": "Can I use password-protected PDFs?",
+        "answer": "No. This tool cannot remove or bypass PDF passwords. Unlock the file in another app, then upload it here."
+      }
+    ]
+  },
+  "qrGenerator": {
+    "formats": [
+      "Text, URL, email, and phone payloads → PNG or SVG download"
+    ],
+    "limitations": "No upload required. Generated codes are created locally.",
+    "tips": [
+      "Use a URL with https:// for scannable web links."
+    ],
+    "faq": [
+      {
+        "question": "What file formats can I download?",
+        "answer": "PNG and SVG after you generate the code."
+      }
+    ]
+  },
+  "qrScanner": {
+    "formats": [
+      "Camera (HTTPS or localhost)",
+      "QR image upload (image/*)"
+    ],
+    "limitations": "Camera needs a secure context (HTTPS or localhost). Decoded links are not opened automatically—copy and verify first.",
+    "tips": [
+      "Allow camera permission when prompted.",
+      "For file scan, use a clear photo of the QR code."
+    ],
+    "faq": [
+      {
+        "question": "Why is the camera button disabled?",
+        "answer": "Browsers only allow camera access on HTTPS or localhost. Use “Upload QR image” on plain HTTP."
+      },
+      {
+        "question": "Will scanned links open automatically?",
+        "answer": "No. Copy the decoded text and verify it before visiting any URL."
+      },
+      {
+        "question": "Is scanning uploaded to your servers?",
+        "answer": "No. Camera and image decoding run locally in your browser."
+      }
+    ]
+  },
+  "wifiQr": {
+    "formats": [
+      "Wi‑Fi network QR (WPA/WEP/none) → PNG or SVG"
+    ],
+    "limitations": "No upload required. Wi‑Fi password is encoded in the QR payload you generate.",
+    "tips": [
+      "Double-check SSID and security type before sharing the code."
+    ],
+    "faq": [
+      {
+        "question": "Is my Wi‑Fi password sent to a server?",
+        "answer": "No. The QR string is built and rendered only in your browser."
+      }
+    ]
+  },
+  "contactQr": {
+    "formats": [
+      "vCard contact fields → PNG or SVG"
+    ],
+    "limitations": "No upload required.",
+    "tips": [
+      "Fill phone and email so scanners can save a full contact card."
+    ],
+    "faq": [
+      {
+        "question": "Which apps read contact QR codes?",
+        "answer": "Most phone camera apps and QR readers that support vCard or MECARD-style payloads."
+      }
+    ]
+  },
+  "wordCounter": {
+    "formats": [
+      "Plain text (typed or pasted)"
+    ],
+    "limitations": "Type or paste text in the page. No file upload.",
+    "tips": [
+      "Counts update as you type."
+    ],
+    "faq": [
+      {
+        "question": "What counts as a word?",
+        "answer": "Words are split on whitespace; numbers and punctuation follow the same rules as the counter on the page."
+      }
+    ]
+  },
+  "characterCounter": {
+    "formats": [
+      "Plain text (typed or pasted)"
+    ],
+    "limitations": "Type or paste text in the page. No file upload.",
+    "tips": [
+      "Useful for social posts and SMS length limits."
+    ],
+    "faq": [
+      {
+        "question": "With or without spaces?",
+        "answer": "The tool shows both character counts as labeled on the page."
+      }
+    ]
+  },
+  "textCaseConverter": {
+    "formats": [
+      "Plain text (typed or pasted)"
+    ],
+    "limitations": "Type or paste text in the page. No file upload.",
+    "tips": [
+      "Convert selection or the whole box depending on the control you use."
+    ]
+  },
+  "removeExtraSpaces": {
+    "formats": [
+      "Plain text (typed or pasted)"
+    ],
+    "limitations": "Type or paste text in the page. No file upload.",
+    "tips": [
+      "Cleans repeated spaces and line breaks without changing words."
+    ]
+  },
+  "textToPdf": {
+    "formats": [
+      "Plain text → PDF download"
+    ],
+    "limitations": "Type or paste text in the page. No file upload.",
+    "tips": [
+      "Set page size, margins, and orientation before downloading."
+    ],
+    "faq": [
+      {
+        "question": "Is there a character limit?",
+        "answer": "Very large text may be slow in the browser; there is no fixed server limit because processing is local."
+      }
+    ]
+  }
+}

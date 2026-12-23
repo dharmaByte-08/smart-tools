@@ -1,0 +1,34 @@
+{
+  "common": {
+    "mailtoNote": "We do not run a contact API yet. Submitting opens your email app with a pre-filled message to our team. You can edit the message before sending. For a hosted form later, connect Formspree, a Cloudflare Worker, or your own backend.",
+    "mailtoOpened": "Your email app should open with a draft message. Send it when ready, or copy the text if no app is configured.",
+    "directEmail": "Prefer email directly?",
+    "notProvided": "Not provided"
+  },
+  "fields": {
+    "name": "Name",
+    "email": "Email",
+    "message": "Message"
+  },
+  "contact": {
+    "submit": "Open email draft",
+    "mailSubject": "{{site}} — Contact message",
+    "mailBodyIntro": "Message sent via SmartToolsHub contact form:"
+  },
+  "issue": {
+    "submit": "Report via email",
+    "toolLabel": "Tool name or URL",
+    "browserLabel": "Browser & device",
+    "browserPlaceholder": "e.g. Chrome 120 on Windows 11",
+    "detailsLabel": "What happened?",
+    "mailSubject": "{{site}} — Issue report",
+    "mailBodyIntro": "Issue report from SmartToolsHub:"
+  },
+  "feature": {
+    "submit": "Send suggestion",
+    "titleLabel": "Feature title",
+    "detailsLabel": "Describe the idea",
+    "mailSubject": "{{site}} — Feature: {{title}}",
+    "mailBodyIntro": "Feature request from SmartToolsHub:"
+  }
+}

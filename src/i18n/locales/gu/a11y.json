@@ -1,0 +1,13 @@
+{
+  "moveFileUp": "{{name}} લિસ્ટમાં ઉપર ખસેડો, સ્થાન {{position}} / {{total}}",
+  "moveFileDown": "{{name}} લિસ્ટમાં નીચે ખસેડો, સ્થાન {{position}} / {{total}}",
+  "removeFile": "{{name}} લિસ્ટમાંથી દૂર કરો",
+  "movePageUp": "પૃષ્ઠ {{position}} ઉપર, સ્થાન {{position}} / {{total}}",
+  "movePageDown": "પૃષ્ઠ {{position}} નીચે, સ્થાન {{position}} / {{total}}",
+  "qualityValue": "{{percent}} ટકા",
+  "zoomValue": "ઝૂમ {{value}}",
+  "dismissAlert": "સૂચના બંધ કરો",
+  "closeDialog": "સંવાદ બંધ કરો",
+  "closeMenu": "મેનુ બંધ કરો",
+  "mainContent": "મુખ્ય સામગ્રી"
+}

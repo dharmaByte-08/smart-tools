@@ -1,0 +1,33 @@
+{
+  "nav": {
+    "home": "Home",
+    "allTools": "All tools",
+    "imageTools": "Image tools",
+    "pdfTools": "PDF tools",
+    "qrTools": "QR tools",
+    "documentTools": "Document tools",
+    "blog": "Blog",
+    "about": "About us",
+    "contact": "Contact us",
+    "faq": "FAQ",
+    "privacy": "Privacy policy",
+    "terms": "Terms & conditions",
+    "disclaimer": "Disclaimer",
+    "cookies": "Cookie policy",
+    "howItWorks": "How it works",
+    "howToUse": "How to use",
+    "security": "Security & privacy",
+    "formats": "Supported formats",
+    "reportIssue": "Report an issue",
+    "featureRequest": "Feature request",
+    "sitemap": "Sitemap"
+  },
+  "footer": {
+    "tools": "Tools",
+    "company": "Company",
+    "legal": "Legal",
+    "support": "Support",
+    "rights": "All rights reserved.",
+    "tagline": "Free browser-based utilities for everyday document and image tasks."
+  }
+}

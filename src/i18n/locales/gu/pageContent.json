@@ -1,0 +1,511 @@
+{
+  "about-us": {
+    "sections": [
+      {
+        "title": "Our mission",
+        "paragraphs": [
+          "SmartToolsHub makes everyday file tasks simple for students, professionals, and families. We believe useful utilities should be fast, understandable, and respectful of your privacy.",
+          "Every tool is designed to run in the browser where possible so you stay in control of your images, PDFs, and text."
+        ]
+      },
+      {
+        "title": "What we offer",
+        "bullets": [
+          "25 focused utilities across image, PDF, QR, and document categories",
+          "English, Gujarati, and Hindi interface labels",
+          "Light and dark themes with mobile-friendly layouts",
+          "Clear limits and honest messaging about what each tool can do"
+        ]
+      },
+      {
+        "title": "How we build",
+        "paragraphs": [
+          "We ship incrementally, test builds in production-like conditions, and document when a feature needs a server or email integration. There is no hidden upload pipeline for tools marked as local-first."
+        ]
+      }
+    ]
+  },
+  "privacy-policy": {
+    "summary": {
+      "title": "ટૂંકમાં",
+      "bullets": [
+        "મોટાભાગના ટૂલ્સ ફાઇલો અને ટેક્સ્ટ તમારા બ્રાઉઝરમાં પ્રોસેસ કરે છે — અમારા સર્વર પર નહીં.",
+        "આ સંસ્કરણમાં વપરાશકર્તા એકાઉન્ટ સિસ્ટમ નથી.",
+        "ભાષા અને થીમ પસંદગી તમારા બ્રાઉઝરમાં સ્થાનિક રીતે સંગ્રહિત થાય છે.",
+        "સંપર્ક ફોર્મ તમારી ઇમેઇલ એપ ખોલે છે; SmartToolsHub API પર પોસ્ટ થતું નથી.",
+        "એનાલિટિક્સ, જાહેરાત અથવા લાઇવ સપોર્ટ ઇમેઇલ ઉમેરો ત્યારે આ પૃષ્ઠ અપડેટ કરો."
+      ]
+    },
+    "sections": [
+      {
+        "title": "સારાંશ",
+        "paragraphs": [
+          "SmartToolsHub એ સ્થિર વેબ એપ્લિકેશન છે. મોટાભાગના ટૂલ્સમાં તમે આપેલ ફાઇલો અને ટેક્સ્ટ તમારા બ્રાઉઝરમાં JavaScript દ્વારા પ્રોસેસ થાય છે. હાલ અમે વપરાશકર્તા એકાઉન્ટ સિસ્ટમ ચલાવતા નથી."
+        ]
+      },
+      {
+        "title": "અમે કયી માહિતી પ્રોસેસ કરીએ છીએ",
+        "bullets": [
+          "ટૂલ માટે તમે પસંદ કરેલી ફાઇલો અને ટેક્સ્ટ — સમર્થિત ફીચર માટે તમારા ઉપકરણ પર પ્રોસેસ; તે ટૂલ્સ માટે SmartToolsHub સર્વર પર મોકલાતું નથી",
+          "ભાષા પસંદગી (localStorage કી smarttoolshub_lang)",
+          "થીમ પસંદગી (localStorage, જો તમે લાઇટ/ડાર્ક મોડ બદલો)",
+          "Cloudflare Pages વગેરે પાછળ ડિપ્લોય કરો તો સ્ટાન્ડર્ડ વેબ સર્વર અથવા CDN લૉગ (IP, યુઝર એજન્ટ, URL) — તમારા હોસ્ટ દ્વારા નિયંત્રિત, એપ કોડમાં સંગ્રહિત નહીં"
+        ]
+      },
+      {
+        "title": "આજે અમે શું નથી કરતા",
+        "paragraphs": [
+          "અમે વ્યક્તિગત ડેટા વેચતા નથી. મુખ્ય ટૂલ્સ માટે રજિસ્ટ્રેશન જરૂરી નથી. અમે પોતાના બેકએન્ડ પર અપલોડ કરેલી ફાઇલો સંગ્રહિત નથી કરતા કારણ કે આ સંસ્કરણમાં એપ્લિકેશન બેકએન્ડ ચાલતો નથી.",
+          "સંપર્ક, સમસ્યા અને ફીચર ફોર્મ API પર પોસ્ટ કરવાને બદલે ડ્રાફ્ટ સાથે તમારી ઇમેઇલ ક્લાયન્ટ ખોલે છે."
+        ]
+      },
+      {
+        "title": "તૃતીય પક્ષો",
+        "paragraphs": [
+          "પછીથી એનાલિટિક્સ અથવા જાહેરાત ઉમેરો તો આ નીતિ અપડેટ કરો અને જરૂરી જગ્યાએ સંમતિ લો. ઓપન-સોર્સ પ્રોજેક્ટ તમારા પોતાના ડોમેનથી ફોન્ટ્સ (Noto, /public/fonts) લોડ કરી શકે છે — ફાઇલ સામગ્રી બહાર ન મોકલાય.",
+          "QR સ્કેનર ફીચર બ્રાઉઝરમાં તમારા કેમેરાનો ઉપયોગ કરે છે; પરવાનગી બ્રાઉઝર માંગે છે અને સિસ્ટમ સેટિંગ્સથી રદ થઈ શકે છે."
+        ]
+      },
+      {
+        "title": "બાળકો",
+        "paragraphs": [
+          "સાઇટ સામાન્ય દર્શકો માટે છે. કેમેરા અથવા ડાઉનલોડ ફીચર વાપરતી વખતે માતાપિતા અથવા વાલીઓ નાની ઉંમરના વપરાશકર્તાઓની દેખરેખ રાખે."
+        ]
+      },
+      {
+        "title": "ફેરફાર અને સંપર્ક",
+        "paragraphs": [
+          "ફીચર વિકસે તેમ અમે આ નીતિ અપડેટ કરી શકીએ છીએ. મહત્વપૂર્ણ ફેરફાર આ પૃષ્ઠ પર નવી તારીખ સાથે દર્શાશે.",
+          "પ્રશ્નો માટે સંપર્ક પૃષ્ઠ વાપરો અથવા support@smarttoolshub.example (લોન્ચ પહેલાં પ્રોડક્શન સરનામા સાથે બદલો)."
+        ]
+      }
+    ]
+  },
+  "terms-and-conditions": {
+    "summary": {
+      "title": "ટૂંકમાં",
+      "bullets": [
+        "સાઇટ કાયદેસર રીતે અને તમારા અધિકાર હોય તેવી ફાઇલો પર વાપરો.",
+        "ટૂલ્સ સામાન્ય ઉપયોગિતા છે — વ્યાવસાયિક કાનૂની અથવા તબીબી સલાહ નથી.",
+        "વિકાસ દરમિયાન અમે ટૂલ્સ બદલી અથવા દૂર કરી શકીએ છીએ.",
+        "મહત્વપૂર્ણ ફાઇલોની બેકઅપ તમારી જવાબદારી છે.",
+        "લોન્ચ પહેલાં સ્થાનિક કાનૂની સલાહથી લાગુ કાયદો વિભાગ અનુકૂળ કરો."
+      ]
+    },
+    "sections": [
+      {
+        "title": "સ્વીકૃતિ",
+        "paragraphs": [
+          "SmartToolsHub ઍક્સેસ કરીને તમે આ શરતો સ્વીકારો છો. અસહમત હોવ તો સાઇટ વાપરશો નહીં."
+        ]
+      },
+      {
+        "title": "મંજૂર ઉપયોગ",
+        "bullets": [
+          "કાયદેસર વ્યક્તિગત અથવા વ્યવસાયિક કામ માટે ટૂલ્સ વાપરો",
+          "બૌદ્ધિક સંપત્તિનું સન્માન — ફક્ત તમને અધિકાર હોય તે ફાઇલો પ્રોસેસ કરો",
+          "સાઇટમાં વિક્ષેપ, દુરુપયોગી રિવર્સ એન્જિનિયરિંગ અથવા તકનીકી મર્યાદા બાયપાસ ન કરો"
+        ]
+      },
+      {
+        "title": "વ્યાવસાયિક સલાહ નહીં",
+        "paragraphs": [
+          "ટૂલ્સ સામાન્ય-ઉદ્દેશ્યની ઉપયોગિતા છે. માનવીય સમીક્ષા વિના આઉટપુટ કાનૂની, તબીબી અથવા અનુપાલન માટે પૂરતું ન પણ હોય."
+        ]
+      },
+      {
+        "title": "ઉપલબ્ધતા",
+        "paragraphs": [
+          "અમે વિશ્વસનીયતા માટે પ્રયત્ન કરીએ છીએ પણ નિરંતર ઍક્સેસની ગેરંટી નથી. વિકાસ દરમિયાન અમે ટૂલ્સ સુધારી અથવા દૂર કરી શકીએ છીએ."
+        ]
+      },
+      {
+        "title": "જવાબદારીની મર્યાદા",
+        "paragraphs": [
+          "કાયદા દ્વારા મંજૂર સીમા સુધી, SmartToolsHub અને યોગદાનકારો પરોક્ષ નુકસાન, ડેટા ખોટ અથવા નફો ગુમાવવા માટે જવાબદાર નથી. મહત્વપૂર્ણ ફાઇલોની બેકઅપ તમારી જવાબદારી છે."
+        ]
+      },
+      {
+        "title": "લાગુ કાયદો",
+        "paragraphs": [
+          "આ શરતો વૈશ્વિક દર્શકો માટે લખાયેલ છે. તમે ચોક્કસ ક્ષેત્રમાં સાઇટ ચલાવો તો લોન્ચ પહેલાં સ્થાનિક કાનૂની સલાહથી આ વિભાગ અનુકૂળ કરો."
+        ]
+      }
+    ]
+  },
+  "disclaimer": {
+    "summary": {
+      "title": "ટૂંકમાં",
+      "bullets": [
+        "ટૂલ્સ \"જેમ છે તેમ\" પ્રદાન થાય છે — કોઈ વોરંટી નથી.",
+        "મર્જ, કમ્પ્રેસ અથવા સંપાદન પહેલાં મૂળ નકલ રાખો.",
+        "કમ્પ્રેશન પરિણામ સોર્સ ફાઇલ અને સેટિંગ્સ પર આધાર રાખે છે.",
+        "QR કોડમાં કોઈપણ URL હોઈ શકે — સ્કેનર ટેક્સ્ટ બતાવે છે; લિંક આપમેળે ખોલતું નથી."
+      ]
+    },
+    "sections": [
+      {
+        "title": "જેમ છે તેમ સેવા",
+        "paragraphs": [
+          "SmartToolsHub અને બધા ટૂલ્સ \"જેમ છે તેમ\" અને \"જેમ ઉપલબ્ધ છે\" પ્રદાન થાય છે — સ્પષ્ટ અથવા તારણ વોરંટી વિના."
+        ]
+      },
+      {
+        "title": "ફાઇલ સલામતી",
+        "paragraphs": [
+          "મર્જ, કમ્પ્રેસ અથવા સંપાદન પહેલાં મૂળ દસ્તાવેજોની નકલ રાખો. મેમરી મર્યાદા, અસમર્થિત ફોર્મેટ અથવા ખરાબ ઇનપુટથી બ્રાઉઝર પ્રોસેસિંગ નિષ્ફળ થઈ શકે."
+        ]
+      },
+      {
+        "title": "કમ્પ્રેશન અને ગુણવત્તા",
+        "paragraphs": [
+          "બ્રાઉઝરમાં PDF કમ્પ્રેશન મર્યાદિત કદ ઘટાડો આપી શકે. છબી કમ્પ્રેશન તમારી સેટિંગ્સ પરથી ગુણવત્તા અને કદ સંતુલિત કરે — પરિણામ સોર્સ ફાઇલ પ્રમાણે બદલાય."
+        ]
+      },
+      {
+        "title": "બાહ્ય લિંક્સ",
+        "paragraphs": [
+          "તમે બનાવેલા QR કોડમાં કોઈપણ URL હોઈ શકે. અમે તમે દાખલ કરેલ ગંતવ્ય અનુસરતા અથવા ટેકો નથી કરતા. સ્કેનર ડિકોડ થયેલ ટેક્સ્ટ બતાવે છે — લિંક આપમેળે ખોલતું નથી."
+        ]
+      }
+    ]
+  },
+  "cookie-policy": {
+    "summary": {
+      "title": "ટૂંકમાં",
+      "bullets": [
+        "ભાષા અને થીમ માટે મુખ્યત્વે localStorage — ટ્રેકિંગ કુકીઝ નહીં.",
+        "ઓપન-સોર્સ એપ પોતે જાહેરાત કુકીઝ સેટ નથી કરતી.",
+        "ભવિષ્યમાં એનાલિટિક્સ ઉમેરો તો અહીં જાહેર કરો.",
+        "સાઇટ ડેટા સાફ કરવાથી ભાષા અને થીમ રીસેટ થાય."
+      ]
+    },
+    "sections": [
+      {
+        "title": "કુકીઝ અને સમાન સંગ્રહ",
+        "paragraphs": [
+          "SmartToolsHub મુખ્યત્વે ટ્રેકિંગ કુકીઝ કરતાં બ્રાઉઝર localStorage વાપરે છે."
+        ],
+        "bullets": [
+          "smarttoolshub_lang — પસંદ કરેલી ભાષા યાદ રાખે છે",
+          "થીમ પસંદગી — UI માં લાઇટ/ડાર્ક મોડ યાદ રાખે છે",
+          "ઓપન-સોર્સ એપ પોતે જાહેરાત કુકીઝ સેટ નથી કરતી"
+        ]
+      },
+      {
+        "title": "ભવિષ્યની એનાલિટિક્સ",
+        "paragraphs": [
+          "ગોપનીયતા-મૈત્રીપૂર્ણ એનાલિટિક્સ (દા.ત. Cloudflare Web Analytics) ઉમેરો તો અહીં જાહેર કરો અને તમારા ક્ષેત્ર મુજબ સંમતિ અથવા ઓપ્ટ-આઉટ બેનર આપો."
+        ]
+      },
+      {
+        "title": "સંગ્રહનું સંચાલન",
+        "paragraphs": [
+          "બ્રાઉઝર સેટિંગ્સથી સાઇટ ડેટા સાફ કરી શકો. સંગ્રહ સાફ કરવાથી ભાષા અને થીમ પસંદગી રીસેટ થાય."
+        ]
+      }
+    ]
+  },
+  "security-privacy": {
+    "summary": {
+      "title": "ટૂંકમાં",
+      "bullets": [
+        "છબી, PDF, QR અને ટેક્સ્ટ ટૂલ્સ ક્લાયન્ટ-સાઇડ લાઇબ્રેરી વાપરે — સામગ્રી ઉપકરણ પર રહે છે.",
+        "અપલોડ મર્યાદાઓ (દા.ત. 25 MB છબી, 50 MB PDF) પ્રોસેસ પહેલાં લાગુ થાય.",
+        "QR કેમેરા માટે HTTPS અથવા localhost અને બ્રાઉઝર પરવાનગી જરૂરી.",
+        "લાઇવ પહેલાં HTTPS ડિપ્લોય કરો અને placeholder સપોર્ટ ઇમેઇલ બદલો."
+      ]
+    },
+    "sections": [
+      {
+        "title": "સ્થાનિક-પ્રથમ પ્રોસેસિંગ",
+        "paragraphs": [
+          "આ પ્રોજેક્ટમાં છબી, PDF, QR અને ટેક્સ્ટ ટૂલ્સ ક્લાયન્ટ-સાઇડ લાઇબ્રેરી (pdf-lib, pdf.js, browser-image-compression, qrcode, વગેરે) વાપરે છે. તે પ્રવાહોમાં તમારી સામગ્રી તમારા ઉપકરણ પર રહે છે."
+        ]
+      },
+      {
+        "title": "અપલોડ માન્યતા",
+        "paragraphs": [
+          "ટૂલ્સ કામ શરૂ કરતાં પહેલાં ફાઇલ પ્રકાર અને કદ મર્યાદા લાગુ કરે છે (દા.ત. PDF અપલોડ 50 MB સુધી), જેથી બ્રાઉઝર મેમરી અયત્નિત ભારથી બચે."
+        ]
+      },
+      {
+        "title": "કેમેરા અને સુરક્ષિત સંદર્ભ",
+        "paragraphs": [
+          "QR સ્કેનિંગ માટે HTTPS અથવા localhost જરૂરી. બ્રાઉઝર દર સત્ર માટે કેમેરા પરવાનગી માંગે છે. અમે કેમેરા સ્ટ્રીમ રેકોર્ડ નથી કરતા."
+        ]
+      },
+      {
+        "title": "હોસ્ટિંગ ભલામણો",
+        "bullets": [
+          "HTTPS પર ડિપ્લોય કરો (દા.ત. Cloudflare Pages)",
+          "પ્રોડક્શન હાર્ડન કરતી વખતે કડક Content-Security-Policy હેડર સેટ કરો",
+          "લાઇવ પહેલાં site config માં placeholder સપોર્ટ ઇમેઇલ બદલો"
+        ]
+      }
+    ]
+  },
+  "how-it-works": {
+    "sections": [
+      {
+        "title": "In your browser",
+        "paragraphs": [
+          "When you open a tool, the app loads JavaScript modules that run entirely in your tab. For local tools, files are read with the File API, transformed in memory, and offered as a download — without a round trip to an application server."
+        ]
+      },
+      {
+        "title": "Why that matters",
+        "bullets": [
+          "Lower latency for typical file sizes",
+          "Fewer privacy concerns than cloud upload services",
+          "Works offline after the first load (service worker may be added in a later phase)"
+        ]
+      },
+      {
+        "title": "Limits",
+        "paragraphs": [
+          "Very large files or many PDF pages can exceed mobile browser memory. Tool pages document caps and suggest desktop browsers when needed."
+        ]
+      }
+    ]
+  },
+  "how-to-use": {
+    "sections": [
+      {
+        "title": "General steps",
+        "bullets": [
+          "Pick a category or use search on the all-tools page",
+          "Read the short description and format list on the tool page",
+          "Upload or paste content, adjust options, then download the result",
+          "Use Reset if you want to start over without reloading the page"
+        ]
+      },
+      {
+        "title": "Tips",
+        "paragraphs": [
+          "Use up-to-date Chrome, Firefox, Safari, or Edge. Keep originals until you verify output quality.",
+          "Switch language from the header — URLs use /en/, /gu/, or /hi/ prefixes for sharing."
+        ]
+      }
+    ]
+  },
+  "supported-formats": {
+    "sections": [
+      {
+        "title": "Images",
+        "bullets": [
+          "JPEG / JPG, PNG, WebP, GIF (tool-specific)",
+          "Common outputs: JPG, PNG, WebP"
+        ]
+      },
+      {
+        "title": "PDF",
+        "bullets": [
+          "Input: PDF files within per-tool size limits",
+          "Output: PDF; some tools export images per page"
+        ]
+      },
+      {
+        "title": "Text & documents",
+        "bullets": [
+          "Plain text input for counters, case tools, and text-to-PDF",
+          "PDF output with embedded Noto fonts for Latin, Gujarati, and Devanagari scripts"
+        ]
+      },
+      {
+        "title": "QR",
+        "bullets": [
+          "Generate PNG/SVG QR codes for text, URLs, Wi‑Fi, and contact payloads",
+          "Scan from image upload or live camera where supported"
+        ]
+      }
+    ]
+  },
+  "contact-us": {
+    "sections": [
+      {
+        "title": "Before you write",
+        "paragraphs": [
+          "Check the FAQ and the tool’s on-page help first. For bugs, the report issue form includes fields for tool name and browser details."
+        ]
+      }
+    ]
+  },
+  "report-issue": {
+    "sections": [
+      {
+        "title": "What helps us fix bugs",
+        "bullets": [
+          "Tool name or full URL",
+          "Browser version and operating system",
+          "Steps to reproduce and expected vs actual behavior",
+          "Sample file only if you are comfortable emailing it — never include passwords"
+        ]
+      }
+    ]
+  },
+  "feature-request": {
+    "sections": [
+      {
+        "title": "Good suggestions",
+        "paragraphs": [
+          "Tell us the problem you are solving, who benefits, and whether it can work fully in the browser. We prioritize privacy-friendly, accessible ideas that fit our categories."
+        ]
+      }
+    ]
+  },
+  "blog": {
+    "sections": [
+      {
+        "title": "Guides on this site",
+        "paragraphs": [
+          "Articles below explain how to use SmartToolsHub safely and effectively. Each guide links to a live tool you can try immediately."
+        ]
+      }
+    ]
+  },
+  "faq": {
+    "sections": [
+      {
+        "title": "Quick help",
+        "paragraphs": [
+          "Answers apply to the current open-source build (browser-only, no backend)."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "શું મારે એકાઉન્ટ બનાવવું પડશે?",
+        "answer": "ના. મૂળ ટૂલ્સ નોંધણી અથવા લૉગિન વગર કામ કરે છે."
+      },
+      {
+        "question": "શું મારી ફાઇલો તમારા સર્વર પર અપલોડ થાય છે?",
+        "answer": "સ્થાનિક/બ્રાઉઝર-આધારિત ટૂલ્સ માટે પ્રોસેસિંગ તમારા ડિવાઇસ પર થાય છે. આ વર્ઝનમાં અમે અપલોડ સંગ્રહિત કરવા સર્વર ચલાવતા નથી."
+      },
+      {
+        "question": "કઈ ભાષાઓ ઉપલબ્ધ છે?",
+        "answer": "ઇંટરફેસ અંગ્રેજી, ગુજરાતી અને હિન્દીમાં છે. ટેક્સ્ટ-ટુ-PDF લેટિન, ગુજરાતી અને દેવનાગરી માટે ફૉન્ટ એમ્બેડ કરે છે."
+      },
+      {
+        "question": "સંપર્ક ફોર્મ મારી ઈમેલ એપ શા માટે ખોલે છે?",
+        "answer": "હજુ backend API નથી. સબમિટ કરતાં ડ્રાફ્ટ ઈમેલ તૈયાર થાય છે જેથી તમે નિયંત્રણમાં રહો. પછી Formspree અથવા પોતાનું API જોડી શકો."
+      },
+      {
+        "question": "શું SmartToolsHub મફત છે?",
+        "answer": "હા. મૂળ ઉપયોગિતાઓ મફત છે. ભવિષ્યની કોઈ પેઇડ સુવિધાઓ સ્પષ્ટ લેબલ સાથે હશે."
+      },
+      {
+        "question": "PDF કમ્પ્રેશનથી સાઇઝ શા માટે ઓછી ન થઈ?",
+        "answer": "ઘણા PDF પહેલેથી ઑપ્ટિમાઇઝ્ડ હોય છે. બ્રાઉઝર ટૂલ ફાઇલ ફરી બનાવે છે; અંદરની છબીઓ ફરી એન્કોડ ન થાય તો ઓછી બચત થઈ શકે."
+      },
+      {
+        "question": "QR સ્કેનર શરૂ શા માટે નથી થતો?",
+        "answer": "HTTPS અથવા localhost વાપરો અને કેમેરા પરવાનગી આપો. અસુરક્ષિત પેજ પર કેટલાક બ્રાઉઝર કેમેરા અવરોધે છે."
+      },
+      {
+        "question": "શું હું ઑફલાઇન ટૂલ્સ વાપરી શકું?",
+        "answer": "પહેલી લોડ પછી ઘણા ટૂલ ઑફલાઇન કામ કરી શકે છે, પરંતુ સાઇट લોડ કરવા નેટવર્ક જોઈએ."
+      }
+    ]
+  },
+  "tools": {
+    "sections": [
+      {
+        "title": "All categories",
+        "paragraphs": [
+          "Use search to filter by name. Each card opens a dedicated tool page with instructions and format details."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Are tools really free?",
+        "answer": "Yes. There is no paywall on core features in this build."
+      },
+      {
+        "question": "Do tools work on phones?",
+        "answer": "Yes for most image, PDF, and text tools. Heavy PDF jobs work best on desktop browsers."
+      }
+    ]
+  },
+  "image-tools": {
+    "sections": [
+      {
+        "title": "What you can do",
+        "paragraphs": [
+          "Compress, resize, crop, convert formats, add watermarks, and prepare images for web or email — all without installing desktop software."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Will compression ruin quality?",
+        "answer": "You control quality and dimensions. Preview when available and keep originals for important photos."
+      },
+      {
+        "question": "Are images uploaded?",
+        "answer": "No server upload in this project — files stay in your browser tab."
+      }
+    ]
+  },
+  "pdf-tools": {
+    "sections": [
+      {
+        "title": "What you can do",
+        "paragraphs": [
+          "Merge, split, rotate, extract pages, compress, and convert PDFs. Thumbnail previews help you pick pages before export."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "What is the file size limit?",
+        "answer": "PDF uploads are capped at 50 MB per file in the current build to protect browser memory."
+      },
+      {
+        "question": "How many pages can I preview?",
+        "answer": "Thumbnail generation stops at 100 pages per document to keep the UI responsive."
+      }
+    ]
+  },
+  "qr-tools": {
+    "sections": [
+      {
+        "title": "What you can do",
+        "paragraphs": [
+          "Create QR codes for URLs, plain text, Wi‑Fi networks, and contact cards. Scan codes from images or your camera where supported."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Does the scanner open links automatically?",
+        "answer": "No. Decoded content is shown for you to review before you take action."
+      },
+      {
+        "question": "Why is camera access required?",
+        "answer": "Live scanning uses your device camera through the browser’s secure APIs."
+      }
+    ]
+  },
+  "document-tools": {
+    "sections": [
+      {
+        "title": "What you can do",
+        "paragraphs": [
+          "Count words and characters, change text case, remove extra spaces, and export multi-script text to PDF with embedded Noto fonts."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Which scripts does text-to-PDF support?",
+        "answer": "English (Latin), Gujarati, and Hindi (Devanagari) via bundled Noto font files."
+      },
+      {
+        "question": "Is my text stored?",
+        "answer": "Text stays in the browser until you download the PDF or clear the page."
+      }
+    ]
+  }
+}

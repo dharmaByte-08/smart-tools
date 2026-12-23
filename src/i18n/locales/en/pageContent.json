@@ -1,0 +1,511 @@
+{
+  "about-us": {
+    "sections": [
+      {
+        "title": "Our mission",
+        "paragraphs": [
+          "SmartToolsHub makes everyday file tasks simple for students, professionals, and families. We believe useful utilities should be fast, understandable, and respectful of your privacy.",
+          "Every tool is designed to run in the browser where possible so you stay in control of your images, PDFs, and text."
+        ]
+      },
+      {
+        "title": "What we offer",
+        "bullets": [
+          "25 focused utilities across image, PDF, QR, and document categories",
+          "English, Gujarati, and Hindi interface labels",
+          "Light and dark themes with mobile-friendly layouts",
+          "Clear limits and honest messaging about what each tool can do"
+        ]
+      },
+      {
+        "title": "How we build",
+        "paragraphs": [
+          "We ship incrementally, test builds in production-like conditions, and document when a feature needs a server or email integration. There is no hidden upload pipeline for tools marked as local-first."
+        ]
+      }
+    ]
+  },
+  "privacy-policy": {
+    "summary": {
+      "title": "At a glance",
+      "bullets": [
+        "Most tools process files and text in your browser — not on our servers.",
+        "We do not run user accounts in this version.",
+        "Language and theme preferences are stored locally in your browser.",
+        "Contact forms open your email app; they do not post to a SmartToolsHub API.",
+        "Update this page when you add analytics, ads, or a production support email."
+      ]
+    },
+    "sections": [
+      {
+        "title": "Overview",
+        "paragraphs": [
+          "SmartToolsHub is a static web application. For most tools, files and text you provide are processed in your browser using JavaScript. We do not operate a user account system at this time."
+        ]
+      },
+      {
+        "title": "Information we process",
+        "bullets": [
+          "Files and text you choose for a tool — processed on your device for supported features; not sent to SmartToolsHub servers for those tools",
+          "Language preference (localStorage key smarttoolshub_lang)",
+          "Theme preference (localStorage, if you change light/dark mode)",
+          "Standard web server or CDN logs if you deploy behind Cloudflare Pages or similar (IP address, user agent, requested URL) — controlled by your host, not stored inside the app code"
+        ]
+      },
+      {
+        "title": "What we do not do today",
+        "paragraphs": [
+          "We do not sell personal data. We do not require registration for core tools. We do not store your uploaded file contents on our own backend because we do not run an application backend in this version.",
+          "Contact, issue, and feature forms open your email client with a draft message instead of posting to an API."
+        ]
+      },
+      {
+        "title": "Third parties",
+        "paragraphs": [
+          "If you embed analytics or advertising later, update this policy and obtain consent where required. The open-source project may load fonts from your own domain (Noto fonts in /public/fonts) without sending file content externally.",
+          "QR scanner features use your device camera in the browser; camera access is requested by the browser and can be revoked in system settings."
+        ]
+      },
+      {
+        "title": "Children",
+        "paragraphs": [
+          "The site is intended for general audiences. Parents and guardians should supervise younger users when using camera or download features."
+        ]
+      },
+      {
+        "title": "Changes & contact",
+        "paragraphs": [
+          "We may update this policy as features evolve. Material changes will be reflected on this page with a revised date.",
+          "Questions: use the contact page or email support@smarttoolshub.example (replace with your production address before launch)."
+        ]
+      }
+    ]
+  },
+  "terms-and-conditions": {
+    "summary": {
+      "title": "At a glance",
+      "bullets": [
+        "Use the site lawfully and only on files you have rights to process.",
+        "Tools are general utilities, not professional legal or medical advice.",
+        "We may change or remove tools during development.",
+        "You are responsible for keeping backups of important files.",
+        "Adapt governing-law wording with local counsel before production launch."
+      ]
+    },
+    "sections": [
+      {
+        "title": "Acceptance",
+        "paragraphs": [
+          "By accessing SmartToolsHub you agree to these terms. If you disagree, do not use the site."
+        ]
+      },
+      {
+        "title": "Permitted use",
+        "bullets": [
+          "Use tools for lawful personal or business tasks",
+          "Respect intellectual property — only process files you have rights to use",
+          "Do not attempt to disrupt the site, reverse engineer maliciously, or bypass technical limits"
+        ]
+      },
+      {
+        "title": "No professional advice",
+        "paragraphs": [
+          "Tools are general-purpose utilities. Output may not meet legal, medical, or compliance requirements without human review."
+        ]
+      },
+      {
+        "title": "Availability",
+        "paragraphs": [
+          "We strive for reliability but do not guarantee uninterrupted access. We may modify or remove tools without notice during development."
+        ]
+      },
+      {
+        "title": "Limitation of liability",
+        "paragraphs": [
+          "To the fullest extent permitted by law, SmartToolsHub and its contributors are not liable for indirect damages, data loss, or lost profits arising from use of the site. You are responsible for keeping backups of important files."
+        ]
+      },
+      {
+        "title": "Governing law",
+        "paragraphs": [
+          "These terms are written for a global audience. If you operate the site in a specific jurisdiction, adapt this section with local legal counsel before production launch."
+        ]
+      }
+    ]
+  },
+  "disclaimer": {
+    "summary": {
+      "title": "At a glance",
+      "bullets": [
+        "Tools are provided as-is without express or implied warranties.",
+        "Keep originals before merge, compress, or edit operations.",
+        "Compression results vary by source file and settings.",
+        "QR codes may encode any URL — the scanner displays text; it does not auto-open links."
+      ]
+    },
+    "sections": [
+      {
+        "title": "As-is service",
+        "paragraphs": [
+          "SmartToolsHub and all tools are provided \"as is\" and \"as available\" without warranties of any kind, whether express or implied."
+        ]
+      },
+      {
+        "title": "File safety",
+        "paragraphs": [
+          "Always keep copies of original documents before merging, compressing, or editing. Browser-based processing can fail due to memory limits, unsupported formats, or corrupted inputs."
+        ]
+      },
+      {
+        "title": "Compression & quality",
+        "paragraphs": [
+          "PDF compression in the browser may produce limited size reduction. Image compression balances quality and size based on your settings — results vary by source file."
+        ]
+      },
+      {
+        "title": "External links",
+        "paragraphs": [
+          "QR codes you create may encode arbitrary URLs. We do not follow or endorse destinations you enter. The scanner displays decoded text for you to review — it does not auto-open links."
+        ]
+      }
+    ]
+  },
+  "cookie-policy": {
+    "summary": {
+      "title": "At a glance",
+      "bullets": [
+        "The app uses localStorage (language, theme) rather than tracking cookies.",
+        "No advertising cookies are set by the open-source app itself.",
+        "Disclose analytics if you add them later.",
+        "Clearing site data resets language and theme preferences."
+      ]
+    },
+    "sections": [
+      {
+        "title": "Cookies & similar storage",
+        "paragraphs": [
+          "SmartToolsHub primarily uses browser localStorage rather than tracking cookies."
+        ],
+        "bullets": [
+          "smarttoolshub_lang — remembers your selected language",
+          "Theme preference — remembers light/dark mode if enabled in the UI",
+          "No advertising cookies are set by the open-source app itself"
+        ]
+      },
+      {
+        "title": "Future analytics",
+        "paragraphs": [
+          "If you add privacy-friendly analytics (e.g. Cloudflare Web Analytics), disclose it here and provide an opt-out or consent banner as required by your region."
+        ]
+      },
+      {
+        "title": "Managing storage",
+        "paragraphs": [
+          "You can clear site data from your browser settings. Clearing storage resets language and theme preferences."
+        ]
+      }
+    ]
+  },
+  "security-privacy": {
+    "summary": {
+      "title": "At a glance",
+      "bullets": [
+        "Image, PDF, QR, and text tools use client-side libraries; content stays on your device for those flows.",
+        "Upload limits (for example 25 MB images, 50 MB PDFs) are enforced before processing.",
+        "QR camera access needs HTTPS or localhost and browser permission.",
+        "Deploy on HTTPS and replace the placeholder support email before going live."
+      ]
+    },
+    "sections": [
+      {
+        "title": "Local-first processing",
+        "paragraphs": [
+          "Image, PDF, QR, and text tools in this project use client-side libraries (pdf-lib, pdf.js, browser-image-compression, qrcode, etc.). Your content stays on your device for those flows."
+        ]
+      },
+      {
+        "title": "Upload validation",
+        "paragraphs": [
+          "Tools enforce file type and size limits (for example, PDF uploads capped at 50 MB) before work begins, reducing accidental overload of browser memory."
+        ]
+      },
+      {
+        "title": "Camera & secure context",
+        "paragraphs": [
+          "QR scanning requires HTTPS or localhost. The browser prompts for camera permission per session. We do not record camera streams."
+        ]
+      },
+      {
+        "title": "Hosting recommendations",
+        "bullets": [
+          "Deploy on HTTPS (e.g. Cloudflare Pages)",
+          "Set strict Content-Security-Policy headers when you harden production",
+          "Replace placeholder support email in site config before going live"
+        ]
+      }
+    ]
+  },
+  "how-it-works": {
+    "sections": [
+      {
+        "title": "In your browser",
+        "paragraphs": [
+          "When you open a tool, the app loads JavaScript modules that run entirely in your tab. For local tools, files are read with the File API, transformed in memory, and offered as a download — without a round trip to an application server."
+        ]
+      },
+      {
+        "title": "Why that matters",
+        "bullets": [
+          "Lower latency for typical file sizes",
+          "Fewer privacy concerns than cloud upload services",
+          "Works offline after the first load (service worker may be added in a later phase)"
+        ]
+      },
+      {
+        "title": "Limits",
+        "paragraphs": [
+          "Very large files or many PDF pages can exceed mobile browser memory. Tool pages document caps and suggest desktop browsers when needed."
+        ]
+      }
+    ]
+  },
+  "how-to-use": {
+    "sections": [
+      {
+        "title": "General steps",
+        "bullets": [
+          "Pick a category or use search on the all-tools page",
+          "Read the short description and format list on the tool page",
+          "Upload or paste content, adjust options, then download the result",
+          "Use Reset if you want to start over without reloading the page"
+        ]
+      },
+      {
+        "title": "Tips",
+        "paragraphs": [
+          "Use up-to-date Chrome, Firefox, Safari, or Edge. Keep originals until you verify output quality.",
+          "Switch language from the header — URLs use /en/, /gu/, or /hi/ prefixes for sharing."
+        ]
+      }
+    ]
+  },
+  "supported-formats": {
+    "sections": [
+      {
+        "title": "Images",
+        "bullets": [
+          "JPEG / JPG, PNG, WebP, GIF (tool-specific)",
+          "Common outputs: JPG, PNG, WebP"
+        ]
+      },
+      {
+        "title": "PDF",
+        "bullets": [
+          "Input: PDF files within per-tool size limits",
+          "Output: PDF; some tools export images per page"
+        ]
+      },
+      {
+        "title": "Text & documents",
+        "bullets": [
+          "Plain text input for counters, case tools, and text-to-PDF",
+          "PDF output with embedded Noto fonts for Latin, Gujarati, and Devanagari scripts"
+        ]
+      },
+      {
+        "title": "QR",
+        "bullets": [
+          "Generate PNG/SVG QR codes for text, URLs, Wi‑Fi, and contact payloads",
+          "Scan from image upload or live camera where supported"
+        ]
+      }
+    ]
+  },
+  "contact-us": {
+    "sections": [
+      {
+        "title": "Before you write",
+        "paragraphs": [
+          "Check the FAQ and the tool’s on-page help first. For bugs, the report issue form includes fields for tool name and browser details."
+        ]
+      }
+    ]
+  },
+  "report-issue": {
+    "sections": [
+      {
+        "title": "What helps us fix bugs",
+        "bullets": [
+          "Tool name or full URL",
+          "Browser version and operating system",
+          "Steps to reproduce and expected vs actual behavior",
+          "Sample file only if you are comfortable emailing it — never include passwords"
+        ]
+      }
+    ]
+  },
+  "feature-request": {
+    "sections": [
+      {
+        "title": "Good suggestions",
+        "paragraphs": [
+          "Tell us the problem you are solving, who benefits, and whether it can work fully in the browser. We prioritize privacy-friendly, accessible ideas that fit our categories."
+        ]
+      }
+    ]
+  },
+  "blog": {
+    "sections": [
+      {
+        "title": "Guides on this site",
+        "paragraphs": [
+          "Articles below explain how to use SmartToolsHub safely and effectively. Each guide links to a live tool you can try immediately."
+        ]
+      }
+    ]
+  },
+  "faq": {
+    "sections": [
+      {
+        "title": "Quick help",
+        "paragraphs": [
+          "Answers apply to the current open-source build (browser-only, no backend)."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Do I need an account?",
+        "answer": "No. Core tools work without registration or login."
+      },
+      {
+        "question": "Are my files uploaded to your servers?",
+        "answer": "For tools marked as local/browser-based, processing happens on your device. We do not run a server in this version to store your uploads."
+      },
+      {
+        "question": "Which languages are supported?",
+        "answer": "The interface is available in English, Gujarati, and Hindi. Text-to-PDF embeds fonts for Latin, Gujarati, and Devanagari scripts."
+      },
+      {
+        "question": "Why does the contact form open my email app?",
+        "answer": "There is no backend API yet. Submitting prepares a draft email so you stay in control of what is sent. You can integrate Formspree or your own API later."
+      },
+      {
+        "question": "Is SmartToolsHub free?",
+        "answer": "Yes. Core utilities are free. Future optional paid features, if any, will be clearly labeled."
+      },
+      {
+        "question": "Why did PDF compression barely change file size?",
+        "answer": "Many PDFs are already optimized. Browser tools rebuild the file and may only achieve modest savings unless images inside the PDF are re-encoded."
+      },
+      {
+        "question": "The QR scanner will not start",
+        "answer": "Use HTTPS or localhost and allow camera permission. Some browsers block camera access on insecure pages."
+      },
+      {
+        "question": "Can I use these tools offline?",
+        "answer": "After the first load, many tools work offline in supported browsers, but you need network access to load the site initially."
+      }
+    ]
+  },
+  "tools": {
+    "sections": [
+      {
+        "title": "All categories",
+        "paragraphs": [
+          "Use search to filter by name. Each card opens a dedicated tool page with instructions and format details."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Are tools really free?",
+        "answer": "Yes. There is no paywall on core features in this build."
+      },
+      {
+        "question": "Do tools work on phones?",
+        "answer": "Yes for most image, PDF, and text tools. Heavy PDF jobs work best on desktop browsers."
+      }
+    ]
+  },
+  "image-tools": {
+    "sections": [
+      {
+        "title": "What you can do",
+        "paragraphs": [
+          "Compress, resize, crop, convert formats, add watermarks, and prepare images for web or email — all without installing desktop software."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Will compression ruin quality?",
+        "answer": "You control quality and dimensions. Preview when available and keep originals for important photos."
+      },
+      {
+        "question": "Are images uploaded?",
+        "answer": "No server upload in this project — files stay in your browser tab."
+      }
+    ]
+  },
+  "pdf-tools": {
+    "sections": [
+      {
+        "title": "What you can do",
+        "paragraphs": [
+          "Merge, split, rotate, extract pages, compress, and convert PDFs. Thumbnail previews help you pick pages before export."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "What is the file size limit?",
+        "answer": "PDF uploads are capped at 50 MB per file in the current build to protect browser memory."
+      },
+      {
+        "question": "How many pages can I preview?",
+        "answer": "Thumbnail generation stops at 100 pages per document to keep the UI responsive."
+      }
+    ]
+  },
+  "qr-tools": {
+    "sections": [
+      {
+        "title": "What you can do",
+        "paragraphs": [
+          "Create QR codes for URLs, plain text, Wi‑Fi networks, and contact cards. Scan codes from images or your camera where supported."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Does the scanner open links automatically?",
+        "answer": "No. Decoded content is shown for you to review before you take action."
+      },
+      {
+        "question": "Why is camera access required?",
+        "answer": "Live scanning uses your device camera through the browser’s secure APIs."
+      }
+    ]
+  },
+  "document-tools": {
+    "sections": [
+      {
+        "title": "What you can do",
+        "paragraphs": [
+          "Count words and characters, change text case, remove extra spaces, and export multi-script text to PDF with embedded Noto fonts."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Which scripts does text-to-PDF support?",
+        "answer": "English (Latin), Gujarati, and Hindi (Devanagari) via bundled Noto font files."
+      },
+      {
+        "question": "Is my text stored?",
+        "answer": "Text stays in the browser until you download the PDF or clear the page."
+      }
+    ]
+  }
+}

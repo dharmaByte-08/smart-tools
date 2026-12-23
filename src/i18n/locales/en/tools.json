@@ -1,0 +1,164 @@
+{
+  "toolPage": {
+    "howToStep1": "Open the tool and review supported formats.",
+    "howToStep2": "Upload your file or enter your text.",
+    "howToStep3": "Adjust options if needed, then run the process.",
+    "howToStep4": "Preview the result and download.",
+    "limitations": "Processing runs in your browser. Images: up to 25 MB each; PDFs: up to 50 MB each; page previews show up to 100 pages where thumbnails are used. Large files may be slow on phones or older browsers.",
+    "faqQ1": "Is my file uploaded to your servers?",
+    "faqA1": "No. This tool processes your file or text locally in your browser. Your content is not sent to our servers.",
+    "faqQ2": "What is the maximum file size?",
+    "faqA2": "Image tools: up to 25 MB per file. PDF tools: up to 50 MB per file. Each upload tool also shows its limit at the top of the page.",
+    "faqQ3": "Which browsers work best?",
+    "faqA3": "Current Chrome, Firefox, Safari, or Edge. QR camera scanning requires HTTPS or localhost.",
+    "howToStepsImage": [
+      "Open the tool and review supported image formats (typically JPG, PNG, or WebP up to 25 MB).",
+      "Upload a file with drag-and-drop or Browse, or adjust on-screen controls.",
+      "Set quality, dimensions, crop, or rotation options as needed.",
+      "Preview the result, then download. Keep your original until you are satisfied."
+    ],
+    "howToStepsPdf": [
+      "Open the PDF tool and note the 50 MB per-file limit on the page.",
+      "Add one or more PDFs in the order shown (for merge/organize tools).",
+      "Choose pages, rotation, watermark text, or compression options if available.",
+      "Download the output PDF and open it once to confirm pages and quality."
+    ],
+    "howToStepsQr": [
+      "Pick generator or scanner mode and read the security note about untrusted links.",
+      "Enter a URL, text, Wi‑Fi, or contact details — or upload an image / allow camera on HTTPS.",
+      "Preview the QR image or the decoded text before sharing or visiting a link.",
+      "Download PNG/SVG or copy the scan result. The scanner does not open links automatically."
+    ],
+    "howToStepsDocument": [
+      "Type or paste text into the editor, or use counters/converters without uploading files.",
+      "Choose PDF page size, margins, or case/spacing options where the tool provides them.",
+      "Check stats or previews on screen before exporting.",
+      "Download PDF or copy text output. Processing stays in your browser tab."
+    ]
+  },
+  "imageCompressor": {
+    "title": "Image Compressor",
+    "shortDesc": "Reduce image file size with adjustable quality.",
+    "description": "Compress JPG, PNG, and WebP images in your browser. Compare original and compressed sizes before download."
+  },
+  "imageResizer": {
+    "title": "Image Resizer",
+    "shortDesc": "Resize by pixels or percentage.",
+    "description": "Change image dimensions with optional aspect ratio lock and live preview."
+  },
+  "jpgToPng": {
+    "title": "JPG to PNG Converter",
+    "shortDesc": "Convert JPEG images to PNG.",
+    "description": "Turn JPG or JPEG files into PNG format while preserving visual quality."
+  },
+  "pngToJpg": {
+    "title": "PNG to JPG Converter",
+    "shortDesc": "Convert PNG to JPG with background color.",
+    "description": "Export PNG images as JPG. Pick a background color for transparent areas."
+  },
+  "imageCropper": {
+    "title": "Image Cropper",
+    "shortDesc": "Crop with aspect ratio presets.",
+    "description": "Select the region you need with free or fixed aspect ratio cropping."
+  },
+  "imageRotator": {
+    "title": "Image Rotator & Flipper",
+    "shortDesc": "Rotate and flip images.",
+    "description": "Rotate left or right and flip horizontally or vertically before download."
+  },
+  "pdfMerge": {
+    "title": "PDF Merge",
+    "shortDesc": "Combine multiple PDFs into one.",
+    "description": "Upload several PDFs, reorder them, and download a single merged document."
+  },
+  "pdfSplit": {
+    "title": "PDF Split",
+    "shortDesc": "Split PDFs by page ranges.",
+    "description": "Divide a PDF into separate files based on pages you choose."
+  },
+  "pdfToJpg": {
+    "title": "PDF to JPG",
+    "shortDesc": "Convert PDF pages to images.",
+    "description": "Render selected PDF pages as JPG images using your browser."
+  },
+  "jpgToPdf": {
+    "title": "JPG to PDF",
+    "shortDesc": "Images into a single PDF.",
+    "description": "Combine JPG and PNG images into one PDF with layout options."
+  },
+  "pdfCompressor": {
+    "title": "PDF Compressor",
+    "shortDesc": "Optimize PDF size when possible.",
+    "description": "Apply practical browser-side optimization. Some PDFs cannot be reduced meaningfully."
+  },
+  "pdfRotate": {
+    "title": "PDF Rotate",
+    "shortDesc": "Rotate selected PDF pages.",
+    "description": "Fix page orientation for specific pages in your document."
+  },
+  "pdfPageExtractor": {
+    "title": "PDF Page Extractor",
+    "shortDesc": "Save selected pages as a new PDF.",
+    "description": "Pick individual pages or ranges and export them separately."
+  },
+  "pdfPageOrganizer": {
+    "title": "PDF Page Organizer",
+    "shortDesc": "Reorder PDF pages.",
+    "description": "Drag thumbnails to rearrange pages, then export an updated PDF."
+  },
+  "pdfWatermark": {
+    "title": "PDF Watermark",
+    "shortDesc": "Add text watermarks.",
+    "description": "Place customizable text watermarks on every page."
+  },
+  "pdfPageRemover": {
+    "title": "PDF Page Remover",
+    "shortDesc": "Delete unwanted pages.",
+    "description": "Select pages to remove and download the updated PDF."
+  },
+  "qrGenerator": {
+    "title": "QR Code Generator",
+    "shortDesc": "Create QR codes for URLs and text.",
+    "description": "Generate downloadable QR codes for links, text, email, and phone numbers."
+  },
+  "qrScanner": {
+    "title": "QR Code Scanner",
+    "shortDesc": "Scan from camera or image.",
+    "description": "Decode QR codes safely. We do not open untrusted links automatically."
+  },
+  "wifiQr": {
+    "title": "Wi‑Fi QR Generator",
+    "shortDesc": "Share Wi‑Fi via QR code.",
+    "description": "Create a scannable code for guests to join your network."
+  },
+  "contactQr": {
+    "title": "Contact QR (vCard)",
+    "shortDesc": "Business card QR codes.",
+    "description": "Encode contact details as a vCard QR for quick sharing."
+  },
+  "wordCounter": {
+    "title": "Word Counter",
+    "shortDesc": "Words, characters, and reading time.",
+    "description": "Count words, sentences, paragraphs, and estimated reading time in real time."
+  },
+  "characterCounter": {
+    "title": "Character Counter",
+    "shortDesc": "Live character statistics.",
+    "description": "Track characters with and without spaces, letters, and digits."
+  },
+  "textCaseConverter": {
+    "title": "Text Case Converter",
+    "shortDesc": "Change letter casing.",
+    "description": "Convert text to upper, lower, title, sentence, or toggle case."
+  },
+  "removeExtraSpaces": {
+    "title": "Remove Extra Spaces",
+    "shortDesc": "Clean spacing and blank lines.",
+    "description": "Trim lines, collapse extra spaces, and tidy duplicate blank lines."
+  },
+  "textToPdf": {
+    "title": "Text to PDF",
+    "shortDesc": "Export text as PDF with Unicode fonts.",
+    "description": "Type or paste text — including Gujarati and Hindi — and download a formatted PDF."
+  }
+}

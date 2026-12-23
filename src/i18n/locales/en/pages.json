@@ -1,0 +1,106 @@
+{
+  "about-us": {
+    "title": "About SmartToolsHub",
+    "description": "Learn about our mission to provide free, accessible online document and image utilities.",
+    "intro": "SmartToolsHub helps students, professionals, and families complete everyday file tasks without installing software. We focus on clarity, privacy, and multilingual access."
+  },
+  "contact-us": {
+    "title": "Contact us",
+    "description": "Contact SmartToolsHub via our mailto form for questions, feedback, and support. Opens a draft in your email app with no server upload.",
+    "intro": "Questions or feedback? Use the form below — it opens a draft in your email app (no server API yet). We will respond as soon as we can."
+  },
+  "privacy-policy": {
+    "title": "Privacy policy",
+    "description": "How SmartToolsHub handles data and browser-based processing.",
+    "intro": "We minimize data collection. Tool processing runs locally in your browser unless a feature explicitly states otherwise."
+  },
+  "terms-and-conditions": {
+    "title": "Terms & conditions",
+    "description": "Terms of use for SmartToolsHub free browser tools. Covers acceptable use, availability, liability limits, and your responsibilities when processing files online.",
+    "intro": "By using this website you agree to use the tools responsibly and comply with applicable laws."
+  },
+  "disclaimer": {
+    "title": "Disclaimer",
+    "description": "Limitations of liability for SmartToolsHub utilities.",
+    "intro": "Tools are provided as-is. Always keep backups of important files before editing."
+  },
+  "cookie-policy": {
+    "title": "Cookie policy",
+    "description": "Learn how SmartToolsHub uses browser local storage for language and theme, and what to disclose if you add analytics or advertising later.",
+    "intro": "We use local storage for language and theme preferences. Analytics cookies may be added later with consent."
+  },
+  "faq": {
+    "title": "FAQ",
+    "description": "Answers about SmartToolsHub privacy, languages (English, Gujarati, Hindi), file size limits, and how local browser processing works.",
+    "intro": "Quick answers about privacy, languages, and how our tools work."
+  },
+  "tools": {
+    "title": "All tools",
+    "description": "Full list of free SmartToolsHub utilities: image, PDF, QR, and text tools in English, Gujarati, and Hindi with local browser processing.",
+    "intro": "Browse every image, PDF, QR, and text tool in one place."
+  },
+  "image-tools": {
+    "title": "Image tools",
+    "description": "Online image compressors, converters, croppers, and more.",
+    "intro": "Edit and optimize photos and graphics directly in your browser."
+  },
+  "pdf-tools": {
+    "title": "PDF tools",
+    "description": "Merge, split, compress, and convert PDF files online.",
+    "intro": "Manage PDF documents without desktop software."
+  },
+  "qr-tools": {
+    "title": "QR code tools",
+    "description": "Generate and scan QR codes for URLs, Wi‑Fi, and contacts.",
+    "intro": "Create scannable codes and decode images securely."
+  },
+  "document-tools": {
+    "title": "Document & text tools",
+    "description": "Word counters, text cleaners, and text to PDF conversion.",
+    "intro": "Work with plain text and export professional PDFs, including Gujarati and Hindi."
+  },
+  "how-to-use": {
+    "title": "How to use",
+    "description": "Step-by-step overview of using any SmartToolsHub tool: upload or enter content, adjust options, preview, and download results safely in your browser.",
+    "intro": "Open a tool, follow the on-page steps, and download your result. Each tool includes format and privacy details."
+  },
+  "blog": {
+    "title": "Blog & guides",
+    "description": "SmartToolsHub guides and tutorials: compress images for email, merge PDFs locally, Gujarati and Hindi text to PDF, and scan QR codes safely.",
+    "intro": "Practical tutorials for compressing images, merging PDFs, and exporting Gujarati or Hindi text to PDF."
+  },
+  "how-it-works": {
+    "title": "How it works",
+    "description": "Behind the scenes of browser-based file processing.",
+    "intro": "Modern web APIs let your browser read and transform files locally for supported tools."
+  },
+  "security-privacy": {
+    "title": "Security & privacy",
+    "description": "How SmartToolsHub keeps files safer with client-side processing, upload validation (25 MB images, 50 MB PDFs), and HTTPS requirements for QR camera access.",
+    "intro": "We validate uploads, limit file sizes, and avoid storing file contents on servers for local-first tools."
+  },
+  "supported-formats": {
+    "title": "Supported file formats",
+    "description": "Input and output formats across SmartToolsHub tools.",
+    "intro": "Each tool page lists its allowed formats. Common types include JPG, PNG, WebP, and PDF."
+  },
+  "report-issue": {
+    "title": "Report an issue",
+    "description": "Report a SmartToolsHub bug or broken tool via our email draft form. Include the tool URL, browser, and steps to reproduce the issue.",
+    "intro": "Describe what happened, which tool you used, and your browser. Submitting opens an email draft to our team."
+  },
+  "feature-request": {
+    "title": "Feature request",
+    "description": "Suggest a new SmartToolsHub feature or tool idea. Use the email draft form to describe your use case and expected behavior.",
+    "intro": "We welcome ideas from our community. Share details below via the email draft form."
+  },
+  "sitemap": {
+    "title": "Sitemap",
+    "description": "Browse all public SmartToolsHub pages, tools, and guides.",
+    "intro": "Human-readable list of pages on this site. For search engines, see /sitemap.xml."
+  },
+  "categoryPageFaqQ1": "Are these tools free?",
+  "categoryPageFaqA1": "Yes, core features are free.",
+  "categoryPageFaqQ2": "Is an account required?",
+  "categoryPageFaqA2": "No account is needed for standard use."
+}

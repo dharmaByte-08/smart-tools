@@ -1,0 +1,33 @@
+{
+  "nav": {
+    "home": "હોમ",
+    "allTools": "બધા સાધનો",
+    "imageTools": "ચિત્ર સાધનો",
+    "pdfTools": "PDF સાધનો",
+    "qrTools": "QR સાધનો",
+    "documentTools": "દસ્તાવેજ સાધનો",
+    "blog": "બ્લોગ",
+    "about": "અમારા વિશે",
+    "contact": "સંપર્ક",
+    "faq": "FAQ",
+    "privacy": "ગોપનીયતા નીતિ",
+    "terms": "નિયમો અને શરતો",
+    "disclaimer": "અસ્વીકરણ",
+    "cookies": "કુકી નીતિ",
+    "howItWorks": "કેવી રીતે કામ કરે છે",
+    "howToUse": "કેવી રીતે વાપરવું",
+    "security": "સુરક્ષા અને ગોપનીયતા",
+    "formats": "સમર્થિત ફોર્મેટ",
+    "reportIssue": "સમસ્યા જાણ કરો",
+    "featureRequest": "ફીચર વિનંતી",
+    "sitemap": "સાઇટમેપ"
+  },
+  "footer": {
+    "tools": "સાધનો",
+    "company": "કંપની",
+    "legal": "કાનૂની",
+    "support": "સહાય",
+    "rights": "સર્વાધિકાર સુરક્ષિત.",
+    "tagline": "રોજિંદા દસ્તાવેજ અને ચિત્ર કાર્યો માટે મફત બ્રાઉઝર સાધનો."
+  }
+}

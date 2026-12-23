@@ -1,0 +1,18 @@
+{
+  "generic": "Something went wrong. Please try again.",
+  "notFound": "The requested resource was not found.",
+  "unsupportedFormat": "This file format is not supported.",
+  "fileTooLarge": "This file is too large for this tool.",
+  "emptyFile": "The selected file is empty.",
+  "processingFailed": "We could not process this file.",
+  "decodeFailed": "Could not read this image. The file may be corrupted.",
+  "invalidPdf": "This PDF could not be read. It may be corrupted.",
+  "pdfEncrypted": "This PDF is password-protected. Remove the password and try again.",
+  "invalidPageRange": "Enter a valid page range for this document.",
+  "noPagesLeft": "At least one page must remain in the document.",
+  "cameraDenied": "Camera access was denied or is unavailable.",
+  "qrNotFound": "No QR code was found in this image.",
+  "emptyPayload": "Enter the required content before generating.",
+  "emptyText": "Enter some text before generating a PDF.",
+  "fontLoadFailed": "Could not load fonts for PDF export. Check your connection and try again."
+}

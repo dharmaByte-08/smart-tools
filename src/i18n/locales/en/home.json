@@ -1,0 +1,56 @@
+{
+  "hero": {
+    "title": "Free online tools for images, PDFs, QR codes & text",
+    "subtitle": "Compress, convert, merge, scan, and count — right in your browser. No install. No signup required for basic use.",
+    "cta": "Explore all tools"
+  },
+  "categories": {
+    "title": "Browse by category",
+    "imageDesc": "Compress, resize, crop, and convert images.",
+    "pdfDesc": "Merge, split, rotate, and convert PDF documents.",
+    "qrDesc": "Generate and scan QR codes for links and contacts.",
+    "documentDesc": "Count words, clean text, and export to PDF."
+  },
+  "why": {
+    "title": "Why choose SmartToolsHub?",
+    "privacyTitle": "Privacy-first",
+    "privacyDesc": "Where supported, your files stay on your device.",
+    "freeTitle": "Free to use",
+    "freeDesc": "Core tools are free with no account required.",
+    "fastTitle": "Fast & simple",
+    "fastDesc": "Clean interfaces designed for all ages and skill levels.",
+    "langTitle": "Multilingual",
+    "langDesc": "Use the site in English, Gujarati, or Hindi."
+  },
+  "howItWorks": {
+    "title": "How it works",
+    "step1Title": "Choose a tool",
+    "step1Desc": "Pick from image, PDF, QR, or text utilities.",
+    "step2Title": "Add your file or text",
+    "step2Desc": "Upload or paste content using the simple form.",
+    "step3Title": "Download the result",
+    "step3Desc": "Save the output to your device in a few clicks."
+  },
+  "recent": {
+    "title": "Recently added",
+    "note": "All 25 tools are available in the browser. Explore guides below for popular workflows."
+  },
+  "blog": {
+    "title": "Guides & tips",
+    "placeholder1Title": "How to compress images for email",
+    "placeholder1Desc": "A practical guide to smaller attachments without losing clarity.",
+    "placeholder2Title": "Merging PDFs safely in your browser",
+    "placeholder2Desc": "Steps to combine documents locally before you share them."
+  },
+  "faqSection": {
+    "title": "Common questions",
+    "q1": "Do I need to create an account?",
+    "a1": "No. Basic tools work without registration.",
+    "q2": "Are my files uploaded to your servers?",
+    "a2": "No. Supported tools process files in your browser — not on our servers. Image limit 25 MB; PDF limit 50 MB per file.",
+    "q3": "Which languages are supported?",
+    "a3": "English, Gujarati, and Hindi.",
+    "q4": "Is SmartToolsHub free?",
+    "a4": "Yes. Core utilities are free. Optional premium features may be added later."
+  }
+}

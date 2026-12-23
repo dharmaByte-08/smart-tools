@@ -1,0 +1,168 @@
+{
+  "indexHeading": "Latest guides",
+  "relatedToolsHeading": "Related tools",
+  "posts": {
+    "compress-images-for-email": {
+      "title": "How to compress images for email",
+      "excerpt": "Smaller attachments without losing clarity — using your browser, not a cloud upload.",
+      "date": "November 15, 2025",
+      "dateIso": "2025-11-15",
+      "relatedToolSlug": "image-compressor",
+      "relatedToolSlug2": "image-resizer",
+      "sections": [
+        {
+          "title": "Start with the right format",
+          "paragraphs": [
+            "Photos from phones are often large JPEG or HEIC files. For email, aim for readable dimensions — typically under 2000 px on the longest edge — and a total size under your provider’s limit (often 10–25 MB)."
+          ]
+        },
+        {
+          "title": "Use SmartToolsHub locally",
+          "paragraphs": [
+            "Open the Image Compressor tool, drop your file (up to 25 MB per image), and choose a quality level. Because processing runs in your browser, the image does not leave your device."
+          ],
+          "bullets": [
+            "Try a moderate quality setting first, then lower only if needed",
+            "Use Image Resizer if dimensions are the main problem — fewer pixels mean smaller files",
+            "Keep the original until the recipient confirms quality"
+          ]
+        },
+        {
+          "title": "When to convert format",
+          "paragraphs": [
+            "PNG is great for screenshots with text; JPEG is better for photos. Use JPG to PNG or PNG to JPG if you need a different format for your email client."
+          ]
+        }
+      ]
+    },
+    "merge-pdfs-in-browser": {
+      "title": "Merging PDFs safely in your browser",
+      "excerpt": "Combine documents locally before sharing contracts, homework, or receipts.",
+      "date": "November 18, 2025",
+      "dateIso": "2025-11-18",
+      "relatedToolSlug": "pdf-merge",
+      "relatedToolSlug2": "pdf-compressor",
+      "sections": [
+        {
+          "title": "Why merge locally",
+          "paragraphs": [
+            "Sensitive PDFs — invoices, IDs, medical forms — should not pass through unknown servers. SmartToolsHub merge runs with pdf-lib entirely in your tab."
+          ]
+        },
+        {
+          "title": "Step by step",
+          "bullets": [
+            "Open PDF Merger and add files in the order you want",
+            "Stay within the 50 MB per-file limit shown on the tool page",
+            "Download the combined PDF and open it once to verify page order"
+          ]
+        },
+        {
+          "title": "If merge fails",
+          "paragraphs": [
+            "Password-protected PDFs must be unlocked first. Very large files may need desktop Chrome or Firefox with more available memory. You can run PDF Compressor afterward if the output is still large for email."
+          ]
+        }
+      ]
+    },
+    "text-to-pdf-gujarati-hindi": {
+      "title": "Text to PDF in Gujarati and Hindi",
+      "excerpt": "Export readable PDFs with proper script shaping using embedded Noto fonts.",
+      "date": "November 20, 2025",
+      "dateIso": "2025-11-20",
+      "relatedToolSlug": "text-to-pdf",
+      "relatedToolSlug2": "word-counter",
+      "sections": [
+        {
+          "title": "Why fonts matter",
+          "paragraphs": [
+            "Plain PDF generators often miss Gujarati or Devanagari glyphs. SmartToolsHub bundles Noto Sans, Noto Sans Gujarati, and Noto Sans Devanagari under /public/fonts for reliable rendering."
+          ]
+        },
+        {
+          "title": "Workflow",
+          "bullets": [
+            "Paste or type text in the Text to PDF tool",
+            "Pick page size and margin options if shown",
+            "Download and open the PDF in your reader to confirm layout"
+          ]
+        },
+        {
+          "title": "Mixing languages",
+          "paragraphs": [
+            "Mixed English and Gujarati/Hindi paragraphs are supported via embedded fonts. Extremely long documents may take longer to generate — wait for the download button to enable. Use Word Counter first if you need length or reading-time estimates."
+          ]
+        }
+      ]
+    },
+    "scan-qr-codes-safely": {
+      "title": "Scan QR Codes Safely and Understand QR Code Links",
+      "excerpt": "Decode QR payloads in your browser, check where a link points, and decide when it is safe to open.",
+      "date": "November 21, 2026",
+      "dateIso": "2026-11-21",
+      "relatedToolSlug": "qr-code-scanner",
+      "relatedToolSlug2": "qr-code-generator",
+      "sections": [
+        {
+          "title": "What a QR code actually contains",
+          "paragraphs": [
+            "A QR code is a compact image that encodes text — often a URL, but it can also hold plain text, Wi‑Fi setup details, contact cards (vCard), or payment strings. The black-and-white pattern is not the website itself; it is instructions your phone or scanner reads to recover that text."
+          ]
+        },
+        {
+          "title": "How QR links work",
+          "paragraphs": [
+            "When the encoded text is a URL, scanning only reveals the address (for example https://example.com/path). Your device does not visit the site until you choose to open the link in a browser. Short links and redirects are common — the QR might show one domain while the final page is another after redirects."
+          ]
+        },
+        {
+          "title": "Inspect before you open",
+          "paragraphs": [
+            "SmartToolsHub QR Code Scanner shows the decoded text on screen and does not automatically open links. Copy the result, read the hostname, and decide whether you recognize it. On HTTPS sites, live camera scanning requires a secure context (HTTPS or localhost); you can also scan a photo of a QR code from file upload."
+          ],
+          "bullets": [
+            "Check spelling of the domain — typosquatting is common (paypa1 vs paypal)",
+            "Be cautious with shortened URLs unless you trust the source",
+            "If the payload is not a URL, treat it as data you still need to verify"
+          ]
+        },
+        {
+          "title": "Warning signs of suspicious or tampered codes",
+          "bullets": [
+            "A sticker placed over an original QR on a poster, menu, or parking meter",
+            "Codes in unsolicited messages asking you to “verify” an account urgently",
+            "Payloads that do not match the business name or language of the sign",
+            "Requests to install unknown apps immediately after scanning"
+          ]
+        },
+        {
+          "title": "Passwords, OTPs, and payments",
+          "paragraphs": [
+            "Do not enter passwords, one-time codes (OTP), card numbers, or banking credentials on a page you reached only because a QR code told you to — especially in public places. Legitimate services rarely ask for full credentials via a surprise QR scan. When in doubt, open the service by typing a known address or using an official app instead."
+          ]
+        },
+        {
+          "title": "Scanning in public places",
+          "paragraphs": [
+            "Menus, transit posters, and event signs often use QR codes for convenience. Prefer codes that are printed as part of the original design rather than peel-off stickers. If something feels off, ask staff for the URL or use the business website directly."
+          ]
+        },
+        {
+          "title": "Scanning is not the same as trusting",
+          "paragraphs": [
+            "Reading a QR code does not prove a site is safe. The scanner does not verify trustworthiness, certificates, or reputation — it only decodes text. You remain responsible for choosing whether to open, share, or act on that content. Generating your own QR codes locally (for example with QR Code Generator) helps you control what you share with others."
+          ]
+        },
+        {
+          "title": "Practical steps before opening a link",
+          "bullets": [
+            "Scan with SmartToolsHub QR Code Scanner and read the full decoded text",
+            "Confirm the domain matches the organization you expect",
+            "Avoid opening links on sensitive accounts while on public Wi‑Fi",
+            "Use QR Code Generator to recreate codes you control for your own signs"
+          ]
+        }
+      ]
+    }
+  }
+}

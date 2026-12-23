@@ -1,0 +1,11 @@
+{
+  "groups": {
+    "home": "Home",
+    "toolsHub": "Tools hubs",
+    "allTools": "All tools",
+    "guides": "Guides",
+    "company": "Company",
+    "support": "Support",
+    "legal": "Legal"
+  }
+}

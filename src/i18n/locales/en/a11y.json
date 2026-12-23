@@ -1,0 +1,13 @@
+{
+  "moveFileUp": "Move {{name}} up in list, position {{position}} of {{total}}",
+  "moveFileDown": "Move {{name}} down in list, position {{position}} of {{total}}",
+  "removeFile": "Remove {{name}} from list",
+  "movePageUp": "Move page {{position}} up, position {{position}} of {{total}}",
+  "movePageDown": "Move page {{position}} down, position {{position}} of {{total}}",
+  "qualityValue": "{{percent}} percent",
+  "zoomValue": "Zoom {{value}}",
+  "dismissAlert": "Dismiss notification",
+  "closeDialog": "Close dialog",
+  "closeMenu": "Close menu",
+  "mainContent": "Main content"
+}
