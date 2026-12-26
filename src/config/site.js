@@ -6,8 +6,8 @@ export const siteConfig = {
   url: import.meta.env.VITE_SITE_URL || 'http://localhost:5173',
   email: 'dharmendratech08@gmail.com',
   contactName: 'SmartToolsHub Support',
-  mobile: '6756437867',
-  address: 'India',
+  mobile: '+91 9510735272',
+  address: 'Gujarat, India',
   twitterHandle: '@smarttoolshub',
   /** Default Open Graph image (absolute URL built in SEOHead). */
   ogImagePath: '/og-default.svg',
