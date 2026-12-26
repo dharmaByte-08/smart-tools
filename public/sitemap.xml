@@ -3,7 +3,7 @@
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>http://localhost:5173/en</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi" />
@@ -11,7 +11,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/gu</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi" />
@@ -19,7 +19,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/hi</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi" />
@@ -27,7 +27,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/en/about-us</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/about-us" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/about-us" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/about-us" />
@@ -35,7 +35,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/gu/about-us</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/about-us" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/about-us" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/about-us" />
@@ -43,7 +43,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/hi/about-us</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/about-us" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/about-us" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/about-us" />
@@ -51,7 +51,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/en/contact-us</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/contact-us" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/contact-us" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/contact-us" />
@@ -59,7 +59,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/gu/contact-us</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/contact-us" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/contact-us" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/contact-us" />
@@ -67,7 +67,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/hi/contact-us</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/contact-us" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/contact-us" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/contact-us" />
@@ -75,7 +75,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/en/privacy-policy</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/privacy-policy" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/privacy-policy" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/privacy-policy" />
@@ -83,7 +83,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/gu/privacy-policy</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/privacy-policy" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/privacy-policy" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/privacy-policy" />
@@ -91,7 +91,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/hi/privacy-policy</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/privacy-policy" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/privacy-policy" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/privacy-policy" />
@@ -99,7 +99,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/en/terms-and-conditions</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/terms-and-conditions" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/terms-and-conditions" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/terms-and-conditions" />
@@ -107,7 +107,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/gu/terms-and-conditions</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/terms-and-conditions" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/terms-and-conditions" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/terms-and-conditions" />
@@ -115,7 +115,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/hi/terms-and-conditions</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/terms-and-conditions" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/terms-and-conditions" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/terms-and-conditions" />
@@ -123,7 +123,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/en/disclaimer</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/disclaimer" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/disclaimer" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/disclaimer" />
@@ -131,7 +131,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/gu/disclaimer</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/disclaimer" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/disclaimer" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/disclaimer" />
@@ -139,7 +139,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/hi/disclaimer</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/disclaimer" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/disclaimer" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/disclaimer" />
@@ -147,7 +147,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/en/cookie-policy</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/cookie-policy" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/cookie-policy" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/cookie-policy" />
@@ -155,7 +155,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/gu/cookie-policy</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/cookie-policy" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/cookie-policy" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/cookie-policy" />
@@ -163,7 +163,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/hi/cookie-policy</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/cookie-policy" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/cookie-policy" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/cookie-policy" />
@@ -171,7 +171,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/en/faq</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/faq" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/faq" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/faq" />
@@ -179,7 +179,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/gu/faq</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/faq" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/faq" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/faq" />
@@ -187,7 +187,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/hi/faq</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/faq" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/faq" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/faq" />
@@ -195,7 +195,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/en/tools</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/tools" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/tools" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/tools" />
@@ -203,7 +203,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/gu/tools</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/tools" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/tools" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/tools" />
@@ -211,7 +211,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/hi/tools</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/tools" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/tools" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/tools" />
@@ -219,7 +219,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/en/image-tools</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/image-tools" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/image-tools" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/image-tools" />
@@ -227,7 +227,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/gu/image-tools</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/image-tools" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/image-tools" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/image-tools" />
@@ -235,7 +235,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/hi/image-tools</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/image-tools" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/image-tools" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/image-tools" />
@@ -243,7 +243,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/en/pdf-tools</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/pdf-tools" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/pdf-tools" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/pdf-tools" />
@@ -251,7 +251,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/gu/pdf-tools</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/pdf-tools" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/pdf-tools" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/pdf-tools" />
@@ -259,7 +259,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/hi/pdf-tools</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/pdf-tools" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/pdf-tools" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/pdf-tools" />
@@ -267,7 +267,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/en/qr-tools</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/qr-tools" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/qr-tools" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/qr-tools" />
@@ -275,7 +275,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/gu/qr-tools</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/qr-tools" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/qr-tools" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/qr-tools" />
@@ -283,7 +283,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/hi/qr-tools</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/qr-tools" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/qr-tools" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/qr-tools" />
@@ -291,7 +291,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/en/document-tools</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/document-tools" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/document-tools" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/document-tools" />
@@ -299,7 +299,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/gu/document-tools</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/document-tools" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/document-tools" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/document-tools" />
@@ -307,7 +307,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/hi/document-tools</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/document-tools" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/document-tools" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/document-tools" />
@@ -315,7 +315,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/en/how-to-use</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/how-to-use" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/how-to-use" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/how-to-use" />
@@ -323,7 +323,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/gu/how-to-use</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/how-to-use" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/how-to-use" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/how-to-use" />
@@ -331,7 +331,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/hi/how-to-use</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/how-to-use" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/how-to-use" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/how-to-use" />
@@ -339,7 +339,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/en/blog</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/blog" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/blog" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/blog" />
@@ -347,7 +347,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/gu/blog</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/blog" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/blog" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/blog" />
@@ -355,7 +355,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/hi/blog</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/blog" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/blog" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/blog" />
@@ -363,7 +363,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/en/how-it-works</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/how-it-works" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/how-it-works" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/how-it-works" />
@@ -371,7 +371,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/gu/how-it-works</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/how-it-works" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/how-it-works" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/how-it-works" />
@@ -379,7 +379,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/hi/how-it-works</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/how-it-works" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/how-it-works" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/how-it-works" />
@@ -387,7 +387,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/en/security-privacy</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/security-privacy" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/security-privacy" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/security-privacy" />
@@ -395,7 +395,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/gu/security-privacy</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/security-privacy" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/security-privacy" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/security-privacy" />
@@ -403,7 +403,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/hi/security-privacy</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/security-privacy" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/security-privacy" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/security-privacy" />
@@ -411,7 +411,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/en/supported-formats</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/supported-formats" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/supported-formats" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/supported-formats" />
@@ -419,7 +419,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/gu/supported-formats</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/supported-formats" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/supported-formats" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/supported-formats" />
@@ -427,7 +427,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/hi/supported-formats</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/supported-formats" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/supported-formats" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/supported-formats" />
@@ -435,7 +435,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/en/report-issue</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/report-issue" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/report-issue" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/report-issue" />
@@ -443,7 +443,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/gu/report-issue</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/report-issue" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/report-issue" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/report-issue" />
@@ -451,7 +451,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/hi/report-issue</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/report-issue" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/report-issue" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/report-issue" />
@@ -459,7 +459,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/en/feature-request</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/feature-request" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/feature-request" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/feature-request" />
@@ -467,7 +467,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/gu/feature-request</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/feature-request" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/feature-request" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/feature-request" />
@@ -475,7 +475,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/hi/feature-request</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/feature-request" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/feature-request" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/feature-request" />
@@ -483,7 +483,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/en/sitemap</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/sitemap" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/sitemap" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/sitemap" />
@@ -491,7 +491,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/gu/sitemap</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/sitemap" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/sitemap" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/sitemap" />
@@ -499,7 +499,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/hi/sitemap</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/sitemap" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/sitemap" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/sitemap" />
@@ -507,7 +507,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/en/image-compressor</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/image-compressor" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/image-compressor" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/image-compressor" />
@@ -515,7 +515,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/gu/image-compressor</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/image-compressor" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/image-compressor" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/image-compressor" />
@@ -523,7 +523,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/hi/image-compressor</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/image-compressor" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/image-compressor" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/image-compressor" />
@@ -531,7 +531,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/en/image-resizer</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/image-resizer" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/image-resizer" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/image-resizer" />
@@ -539,7 +539,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/gu/image-resizer</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/image-resizer" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/image-resizer" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/image-resizer" />
@@ -547,7 +547,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/hi/image-resizer</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/image-resizer" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/image-resizer" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/image-resizer" />
@@ -555,7 +555,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/en/jpg-to-png</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/jpg-to-png" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/jpg-to-png" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/jpg-to-png" />
@@ -563,7 +563,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/gu/jpg-to-png</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/jpg-to-png" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/jpg-to-png" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/jpg-to-png" />
@@ -571,7 +571,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/hi/jpg-to-png</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/jpg-to-png" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/jpg-to-png" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/jpg-to-png" />
@@ -579,7 +579,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/en/png-to-jpg</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/png-to-jpg" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/png-to-jpg" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/png-to-jpg" />
@@ -587,7 +587,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/gu/png-to-jpg</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/png-to-jpg" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/png-to-jpg" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/png-to-jpg" />
@@ -595,7 +595,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/hi/png-to-jpg</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/png-to-jpg" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/png-to-jpg" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/png-to-jpg" />
@@ -603,7 +603,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/en/image-cropper</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/image-cropper" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/image-cropper" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/image-cropper" />
@@ -611,7 +611,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/gu/image-cropper</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/image-cropper" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/image-cropper" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/image-cropper" />
@@ -619,7 +619,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/hi/image-cropper</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/image-cropper" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/image-cropper" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/image-cropper" />
@@ -627,7 +627,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/en/image-rotator</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/image-rotator" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/image-rotator" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/image-rotator" />
@@ -635,7 +635,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/gu/image-rotator</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/image-rotator" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/image-rotator" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/image-rotator" />
@@ -643,7 +643,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/hi/image-rotator</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/image-rotator" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/image-rotator" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/image-rotator" />
@@ -651,7 +651,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/en/pdf-merge</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/pdf-merge" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/pdf-merge" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/pdf-merge" />
@@ -659,7 +659,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/gu/pdf-merge</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/pdf-merge" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/pdf-merge" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/pdf-merge" />
@@ -667,7 +667,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/hi/pdf-merge</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/pdf-merge" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/pdf-merge" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/pdf-merge" />
@@ -675,7 +675,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/en/pdf-split</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/pdf-split" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/pdf-split" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/pdf-split" />
@@ -683,7 +683,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/gu/pdf-split</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/pdf-split" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/pdf-split" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/pdf-split" />
@@ -691,7 +691,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/hi/pdf-split</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/pdf-split" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/pdf-split" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/pdf-split" />
@@ -699,7 +699,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/en/pdf-to-jpg</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/pdf-to-jpg" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/pdf-to-jpg" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/pdf-to-jpg" />
@@ -707,7 +707,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/gu/pdf-to-jpg</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/pdf-to-jpg" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/pdf-to-jpg" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/pdf-to-jpg" />
@@ -715,7 +715,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/hi/pdf-to-jpg</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/pdf-to-jpg" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/pdf-to-jpg" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/pdf-to-jpg" />
@@ -723,7 +723,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/en/jpg-to-pdf</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/jpg-to-pdf" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/jpg-to-pdf" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/jpg-to-pdf" />
@@ -731,7 +731,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/gu/jpg-to-pdf</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/jpg-to-pdf" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/jpg-to-pdf" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/jpg-to-pdf" />
@@ -739,7 +739,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/hi/jpg-to-pdf</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/jpg-to-pdf" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/jpg-to-pdf" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/jpg-to-pdf" />
@@ -747,7 +747,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/en/pdf-compressor</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/pdf-compressor" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/pdf-compressor" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/pdf-compressor" />
@@ -755,7 +755,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/gu/pdf-compressor</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/pdf-compressor" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/pdf-compressor" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/pdf-compressor" />
@@ -763,7 +763,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/hi/pdf-compressor</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/pdf-compressor" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/pdf-compressor" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/pdf-compressor" />
@@ -771,7 +771,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/en/pdf-rotate</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/pdf-rotate" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/pdf-rotate" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/pdf-rotate" />
@@ -779,7 +779,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/gu/pdf-rotate</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/pdf-rotate" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/pdf-rotate" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/pdf-rotate" />
@@ -787,7 +787,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/hi/pdf-rotate</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/pdf-rotate" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/pdf-rotate" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/pdf-rotate" />
@@ -795,7 +795,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/en/pdf-page-extractor</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/pdf-page-extractor" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/pdf-page-extractor" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/pdf-page-extractor" />
@@ -803,7 +803,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/gu/pdf-page-extractor</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/pdf-page-extractor" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/pdf-page-extractor" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/pdf-page-extractor" />
@@ -811,7 +811,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/hi/pdf-page-extractor</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/pdf-page-extractor" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/pdf-page-extractor" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/pdf-page-extractor" />
@@ -819,7 +819,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/en/pdf-page-organizer</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/pdf-page-organizer" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/pdf-page-organizer" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/pdf-page-organizer" />
@@ -827,7 +827,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/gu/pdf-page-organizer</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/pdf-page-organizer" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/pdf-page-organizer" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/pdf-page-organizer" />
@@ -835,7 +835,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/hi/pdf-page-organizer</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/pdf-page-organizer" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/pdf-page-organizer" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/pdf-page-organizer" />
@@ -843,7 +843,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/en/pdf-watermark</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/pdf-watermark" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/pdf-watermark" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/pdf-watermark" />
@@ -851,7 +851,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/gu/pdf-watermark</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/pdf-watermark" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/pdf-watermark" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/pdf-watermark" />
@@ -859,7 +859,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/hi/pdf-watermark</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/pdf-watermark" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/pdf-watermark" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/pdf-watermark" />
@@ -867,7 +867,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/en/pdf-page-remover</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/pdf-page-remover" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/pdf-page-remover" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/pdf-page-remover" />
@@ -875,7 +875,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/gu/pdf-page-remover</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/pdf-page-remover" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/pdf-page-remover" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/pdf-page-remover" />
@@ -883,7 +883,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/hi/pdf-page-remover</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/pdf-page-remover" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/pdf-page-remover" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/pdf-page-remover" />
@@ -891,7 +891,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/en/qr-code-generator</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/qr-code-generator" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/qr-code-generator" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/qr-code-generator" />
@@ -899,7 +899,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/gu/qr-code-generator</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/qr-code-generator" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/qr-code-generator" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/qr-code-generator" />
@@ -907,7 +907,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/hi/qr-code-generator</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/qr-code-generator" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/qr-code-generator" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/qr-code-generator" />
@@ -915,7 +915,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/en/qr-code-scanner</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/qr-code-scanner" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/qr-code-scanner" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/qr-code-scanner" />
@@ -923,7 +923,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/gu/qr-code-scanner</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/qr-code-scanner" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/qr-code-scanner" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/qr-code-scanner" />
@@ -931,7 +931,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/hi/qr-code-scanner</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/qr-code-scanner" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/qr-code-scanner" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/qr-code-scanner" />
@@ -939,7 +939,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/en/wifi-qr-generator</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/wifi-qr-generator" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/wifi-qr-generator" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/wifi-qr-generator" />
@@ -947,7 +947,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/gu/wifi-qr-generator</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/wifi-qr-generator" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/wifi-qr-generator" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/wifi-qr-generator" />
@@ -955,7 +955,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/hi/wifi-qr-generator</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/wifi-qr-generator" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/wifi-qr-generator" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/wifi-qr-generator" />
@@ -963,7 +963,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/en/contact-qr-generator</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/contact-qr-generator" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/contact-qr-generator" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/contact-qr-generator" />
@@ -971,7 +971,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/gu/contact-qr-generator</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/contact-qr-generator" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/contact-qr-generator" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/contact-qr-generator" />
@@ -979,7 +979,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/hi/contact-qr-generator</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/contact-qr-generator" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/contact-qr-generator" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/contact-qr-generator" />
@@ -987,7 +987,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/en/word-counter</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/word-counter" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/word-counter" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/word-counter" />
@@ -995,7 +995,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/gu/word-counter</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/word-counter" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/word-counter" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/word-counter" />
@@ -1003,7 +1003,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/hi/word-counter</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/word-counter" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/word-counter" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/word-counter" />
@@ -1011,7 +1011,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/en/character-counter</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/character-counter" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/character-counter" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/character-counter" />
@@ -1019,7 +1019,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/gu/character-counter</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/character-counter" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/character-counter" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/character-counter" />
@@ -1027,7 +1027,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/hi/character-counter</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/character-counter" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/character-counter" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/character-counter" />
@@ -1035,7 +1035,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/en/text-case-converter</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/text-case-converter" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/text-case-converter" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/text-case-converter" />
@@ -1043,7 +1043,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/gu/text-case-converter</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/text-case-converter" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/text-case-converter" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/text-case-converter" />
@@ -1051,7 +1051,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/hi/text-case-converter</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/text-case-converter" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/text-case-converter" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/text-case-converter" />
@@ -1059,7 +1059,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/en/remove-extra-spaces</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/remove-extra-spaces" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/remove-extra-spaces" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/remove-extra-spaces" />
@@ -1067,7 +1067,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/gu/remove-extra-spaces</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/remove-extra-spaces" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/remove-extra-spaces" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/remove-extra-spaces" />
@@ -1075,7 +1075,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/hi/remove-extra-spaces</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/remove-extra-spaces" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/remove-extra-spaces" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/remove-extra-spaces" />
@@ -1083,7 +1083,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/en/text-to-pdf</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/text-to-pdf" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/text-to-pdf" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/text-to-pdf" />
@@ -1091,7 +1091,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/gu/text-to-pdf</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/text-to-pdf" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/text-to-pdf" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/text-to-pdf" />
@@ -1099,7 +1099,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/hi/text-to-pdf</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/text-to-pdf" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/text-to-pdf" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/text-to-pdf" />
@@ -1107,7 +1107,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/en/blog/compress-images-for-email</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/blog/compress-images-for-email" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/blog/compress-images-for-email" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/blog/compress-images-for-email" />
@@ -1115,7 +1115,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/gu/blog/compress-images-for-email</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/blog/compress-images-for-email" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/blog/compress-images-for-email" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/blog/compress-images-for-email" />
@@ -1123,7 +1123,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/hi/blog/compress-images-for-email</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/blog/compress-images-for-email" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/blog/compress-images-for-email" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/blog/compress-images-for-email" />
@@ -1131,7 +1131,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/en/blog/merge-pdfs-in-browser</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/blog/merge-pdfs-in-browser" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/blog/merge-pdfs-in-browser" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/blog/merge-pdfs-in-browser" />
@@ -1139,7 +1139,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/gu/blog/merge-pdfs-in-browser</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/blog/merge-pdfs-in-browser" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/blog/merge-pdfs-in-browser" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/blog/merge-pdfs-in-browser" />
@@ -1147,7 +1147,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/hi/blog/merge-pdfs-in-browser</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/blog/merge-pdfs-in-browser" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/blog/merge-pdfs-in-browser" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/blog/merge-pdfs-in-browser" />
@@ -1155,7 +1155,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/en/blog/text-to-pdf-gujarati-hindi</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/blog/text-to-pdf-gujarati-hindi" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/blog/text-to-pdf-gujarati-hindi" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/blog/text-to-pdf-gujarati-hindi" />
@@ -1163,7 +1163,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/gu/blog/text-to-pdf-gujarati-hindi</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/blog/text-to-pdf-gujarati-hindi" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/blog/text-to-pdf-gujarati-hindi" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/blog/text-to-pdf-gujarati-hindi" />
@@ -1171,7 +1171,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/hi/blog/text-to-pdf-gujarati-hindi</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/blog/text-to-pdf-gujarati-hindi" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/blog/text-to-pdf-gujarati-hindi" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/blog/text-to-pdf-gujarati-hindi" />
@@ -1179,7 +1179,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/en/blog/scan-qr-codes-safely</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/blog/scan-qr-codes-safely" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/blog/scan-qr-codes-safely" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/blog/scan-qr-codes-safely" />
@@ -1187,7 +1187,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/gu/blog/scan-qr-codes-safely</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/blog/scan-qr-codes-safely" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/blog/scan-qr-codes-safely" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/blog/scan-qr-codes-safely" />
@@ -1195,7 +1195,7 @@
   </url>
   <url>
     <loc>http://localhost:5173/hi/blog/scan-qr-codes-safely</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="http://localhost:5173/en/blog/scan-qr-codes-safely" />
     <xhtml:link rel="alternate" hreflang="gu" href="http://localhost:5173/gu/blog/scan-qr-codes-safely" />
     <xhtml:link rel="alternate" hreflang="hi" href="http://localhost:5173/hi/blog/scan-qr-codes-safely" />
