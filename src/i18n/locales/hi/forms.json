@@ -8,9 +8,12 @@
   "fields": {
     "name": "नाम",
     "email": "ईमेल",
+    "mobile": "मोबाइल",
+    "address": "पता",
     "message": "संदेश"
   },
   "contact": {
+    "detailsHeading": "संपर्क विवरण",
     "submit": "ईमेल ड्राफ्ट खोलें",
     "mailSubject": "{{site}} — संपर्क संदेश",
     "mailBodyIntro": "SmartToolsHub संपर्क फॉर्म से संदेश:"

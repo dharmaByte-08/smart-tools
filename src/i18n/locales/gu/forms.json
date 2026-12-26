@@ -8,9 +8,12 @@
   "fields": {
     "name": "નામ",
     "email": "ઈમેલ",
+    "mobile": "મોબાઇલ",
+    "address": "સરનામું",
     "message": "સંદેશ"
   },
   "contact": {
+    "detailsHeading": "સંપર્ક વિગતો",
     "submit": "ઈમેલ ડ્રાફ્ટ ખોલો",
     "mailSubject": "{{site}} — સંપર્ક સંદેશ",
     "mailBodyIntro": "SmartToolsHub સંપર્ક ફોર્મ દ્વારા સંદેશ:"

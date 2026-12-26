@@ -4,7 +4,10 @@ export const siteConfig = {
   description:
     'Free online image, PDF, QR code, and text utilities. Process files in your browser with privacy-first tools in English, Gujarati, and Hindi.',
   url: import.meta.env.VITE_SITE_URL || 'http://localhost:5173',
-  email: 'support@smarttoolshub.example',
+  email: 'dharmendratech08@gmail.com',
+  contactName: 'SmartToolsHub Support',
+  mobile: '6756437867',
+  address: 'India',
   twitterHandle: '@smarttoolshub',
   /** Default Open Graph image (absolute URL built in SEOHead). */
   ogImagePath: '/og-default.svg',
